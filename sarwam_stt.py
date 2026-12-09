@@ -2,7 +2,7 @@ from sarvamai import SarvamAI
 import os
 
 client = SarvamAI(
-    api_subscription_key="sk_j3w99pdu_I0UL31EZj87uL6ywYld4N1JS",
+    api_subscription_key="sarwam api key",
 )
 
 

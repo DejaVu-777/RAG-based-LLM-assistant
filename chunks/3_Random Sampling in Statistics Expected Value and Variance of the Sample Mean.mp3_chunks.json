@@ -1,0 +1,1215 @@
+{
+  "chunks": [
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0,
+      "end": 0.012707,
+      "text": " Welcome back."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.012707,
+      "end": 0.141276,
+      "text": " Okay, so we're talking about the theory of random sampling to say something about a large but unknown population in terms of a random smaller sample of that population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.141276,
+      "end": 0.21752,
+      "text": " This is useful all over in statistics, and this is kind of an entry point to more advanced topics."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.21752,
+      "end": 0.291522,
+      "text": " So, we showed last time that you can have this population, which is kind of a large population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.291522,
+      "end": 0.347584,
+      "text": " Its PDF may or may not even be known, but it has a mean and a variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.347584,
+      "end": 0.539689,
+      "text": " And then, um, the sample statistics, if I take a sub-sample, a little n sub-sample of that big N population, those samples become random variables, and the average of those random variables, x bar, um, is Hopefully an estimate of the population mean mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.539689,
+      "end": 0.620418,
+      "text": " So the kind of uh sample mean should be a good estimate of the population mean under some circumstances."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.620418,
+      "end": 0.68246,
+      "text": " And we can also compute things like the sample variance and so on and so forth."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.68246,
+      "end": 0.71236,
+      "text": " So this opens up a ton of questions."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.71236,
+      "end": 0.740765,
+      "text": " um all kinds of questions come up."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.740765,
+      "end": 0.796079,
+      "text": " So Question 1, um, does the expectation of X bar, does X bar equal mu?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.796079,
+      "end": 0.909698,
+      "text": " We we've kind of hinted that this sample mean should converge uh to mu and the as as little n gets bigger and bigger, as my sample size gets bigger."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.909698,
+      "end": 0.98968,
+      "text": " But can I actually show that the expectation of this random variable is in fact the population mean mu?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 0.98968,
+      "end": 1.012105,
+      "text": " That would be very useful."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.012105,
+      "end": 1.036772,
+      "text": " We're going to do that today."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.036772,
+      "end": 1.052469,
+      "text": " Another question."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.052469,
+      "end": 1.080874,
+      "text": " um, what is the variance of x bar?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.080874,
+      "end": 1.148896,
+      "text": " Meaning, we we have a pretty good gut feeling that this sample mean should be Gaussian."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.148896,
+      "end": 1.178048,
+      "text": " distributed for reasonably large n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.178048,
+      "end": 1.213928,
+      "text": " We know that from the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.213928,
+      "end": 1.286435,
+      "text": " This should be kind of normally distributed, hopefully with a center around the true mean mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.286435,
+      "end": 1.323062,
+      "text": " But what's the variance of that distribution?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.323062,
+      "end": 1.344739,
+      "text": " Is it a fat distribution?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.344739,
+      "end": 1.357446,
+      "text": " Is it skinny?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.357446,
+      "end": 1.452377,
+      "text": " We want the variance of x bar to be really, really small because that means x bar is a really, really tight estimate of mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.452377,
+      "end": 1.474054,
+      "text": " So this has implications."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.474054,
+      "end": 1.569733,
+      "text": " um, about the convergence of these values with n, how fast is x bar converging to mu, how efficient is it, things like that."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.569733,
+      "end": 1.672887,
+      "text": " There's questions, you know, are is there a bias, is it, is the expectation of x bar mu plus some constant offset, you know, is there."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.672887,
+      "end": 1.694564,
+      "text": " Any bias in my estimates."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.694564,
+      "end": 1.730444,
+      "text": " Those are all powerful statistics questions."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.730444,
+      "end": 1.82986,
+      "text": " We're going to ask and answer those for this very, very simple case of simple random sampling to infer things about a population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.82986,
+      "end": 1.876952,
+      "text": " But these questions hold much more generally in statistics."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.876952,
+      "end": 1.914327,
+      "text": " In data analysis and even in machine learning."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.914327,
+      "end": 1.997299,
+      "text": " Okay, does my, you know, if I sample data, do I converge to a good model of a much bigger, complex process?"
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 1.997299,
+      "end": 2.004026,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.004026,
+      "end": 2.010753,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.010753,
+      "end": 2.166231,
+      "text": " So we're going to jump in, uh, and we're going to start with the expectation value because that's always easier to work with than the variance because the formula is simpler than the formula for variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.166231,
+      "end": 2.255183,
+      "text": " So we want to show that the expectation value of X bar equals mu, meaning that x bar is an unbiased estimate of mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.255183,
+      "end": 2.296295,
+      "text": " So we say that x bar is an unbiased estimate of mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.296295,
+      "end": 2.377024,
+      "text": " This is statistics language for the expectation value of x bar equals mu, and there's no constant error."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.377024,
+      "end": 2.446541,
+      "text": " So the x x bar is unbiased, meaning it it converges, its expectation value is exactly mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.446541,
+      "end": 2.478683,
+      "text": " Okay, so we're going to prove this now."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.478683,
+      "end": 2.50335,
+      "text": " This is pretty easy to prove."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.50335,
+      "end": 2.531755,
+      "text": " uh, maybe I will do this in green."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.531755,
+      "end": 2.558665,
+      "text": " So the expectation of X bar, um."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.558665,
+      "end": 2.609494,
+      "text": " is literally, I'm just going to plug this in to the expectation."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.609494,
+      "end": 2.687981,
+      "text": " This is equal to the expectation of 1 over n, sum i equals 1 to n of each of my random variables X i."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.687981,
+      "end": 2.767215,
+      "text": " Now we know that we can pop this constant out and the expectation of a sum is the sum of expectations."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.767215,
+      "end": 2.812065,
+      "text": " So this equals 1 over n sum i equals 1 to n expectation."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.812065,
+      "end": 2.832247,
+      "text": " of each of these X i's."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.832247,
+      "end": 2.921199,
+      "text": " Here's a really important fact that I need you to to believe and to know, and I'm just going to write it down here."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.921199,
+      "end": 2.990716,
+      "text": " The X for any uh for any individual X for any individual uh individual individual sample."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.990716,
+      "end": 2.996696,
+      "text": " X i."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 2.996696,
+      "end": 3.136477,
+      "text": " The expected value of X i is equal to mu, uh and the variance of X i is equal to sigma squared, where mu is the true population mean and sigma squared is the true population variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.136477,
+      "end": 3.157407,
+      "text": " This is super important."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.157407,
+      "end": 3.271773,
+      "text": " Any one of these individual samples, its expected value is mean mu and its expected variance is sigma squared, where those are the population values."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.271773,
+      "end": 3.31737,
+      "text": " You can actually convince yourself of this pretty easily."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.31737,
+      "end": 3.351755,
+      "text": " You can write down this expectation value."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.351755,
+      "end": 3.433979,
+      "text": " um, this, I'll just do it for for the expected value, and you can convince yourself also for the variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.433979,
+      "end": 3.439211,
+      "text": " um."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.439211,
+      "end": 3.577497,
+      "text": " This is the sum over every single possible n, over all of the big N, j equals 1, of all of the little values x j times the probability that my random variable x i equals little x j."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.577497,
+      "end": 3.632064,
+      "text": " That's just the definition of expected value of this random variable."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.632064,
+      "end": 3.715036,
+      "text": " It's the sum over all the possible things it could be times the probability that it is actually that thing."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.715036,
+      "end": 3.78829,
+      "text": " And there are each of these, the chance that I drew any one of these for X i is just 1 over n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.78829,
+      "end": 3.808472,
+      "text": " That's the probability."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.808472,
+      "end": 3.877989,
+      "text": " So this equals the sum over uh big N of little x j times the probability of 1 over big N."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.877989,
+      "end": 3.914616,
+      "text": " This is the definition of my population mean."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.914616,
+      "end": 3.960213,
+      "text": " It's 1 over n times the sum of all of these little x i's."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 3.960213,
+      "end": 4.099246,
+      "text": " So you can convince yourself anyway that each of these random variables, each of these x i's, their expected value is mu and their expected variance, their variance is sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.099246,
+      "end": 4.162035,
+      "text": " You can think about it because each of these x's is pulled from this population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.162035,
+      "end": 4.245007,
+      "text": " So you can kind of say that x i is distributed according to whatever the distribution of my population was."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.245007,
+      "end": 4.337696,
+      "text": " Okay, whatever my population distribution is, each of these X i's is randomly sampled from that population distribution."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.337696,
+      "end": 4.38703,
+      "text": " So anyway, this Let's go back to to what we're trying to show."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.38703,
+      "end": 4.435617,
+      "text": " We're trying to show that the expectation of x bar equals mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.435617,
+      "end": 4.558953,
+      "text": " So we take our sample mean x bar, we plug it into this expectation, and it's the sum of all of these little the these random variables x i times 1 over little n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.558953,
+      "end": 4.578388,
+      "text": " The constant pops out."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.578388,
+      "end": 4.639682,
+      "text": " The sum of an expect, the expectation of a sum is the sum of the expectations."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.639682,
+      "end": 4.677804,
+      "text": " And now each of these expectation values is mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.677804,
+      "end": 4.712936,
+      "text": " So I have essentially this equals 1 over n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.712936,
+      "end": 4.750311,
+      "text": " times the sum of i equals 1 to little n of mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.750311,
+      "end": 4.774978,
+      "text": " Each of these is equal to mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.774978,
+      "end": 4.803383,
+      "text": " This is n times mu times 1 over n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.803383,
+      "end": 4.82805,
+      "text": " This whole thing just equals."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.82805,
+      "end": 4.833282,
+      "text": " mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.833282,
+      "end": 4.868414,
+      "text": " The expected value of x bar is equal to mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.868414,
+      "end": 4.883364,
+      "text": " Very, very cool."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.883364,
+      "end": 4.934193,
+      "text": " This means that x bar, the sample mean, is an unbiased estimate."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.934193,
+      "end": 4.956618,
+      "text": " of the population mean mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 4.956618,
+      "end": 5.082944,
+      "text": " And hopefully as n gets bigger and bigger, this expected value, um sorry, this distribution of x bar gets tighter and tighter and tighter around this expected value."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.082944,
+      "end": 5.089671,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.089671,
+      "end": 5.124056,
+      "text": " um, maybe I'll just draw a little picture."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.124056,
+      "end": 5.207775,
+      "text": " So, um, probably I have some population distribution and I'm actually going to draw it to be kind of gnarly."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.207775,
+      "end": 5.24814,
+      "text": " um, but let's say it has some mean value, some mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.24814,
+      "end": 5.396891,
+      "text": " The sample mean X bar, by the central limit theorem, we'll prove this later, but by the central limit theorem, X bar is going to be a normally distributed variable about its expected value of mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.396891,
+      "end": 5.508267,
+      "text": " So, X bar should be normally distributed with its expectation value centered around mu, and we want X bar to get Tighter and tighter and tighter."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.508267,
+      "end": 5.590491,
+      "text": " We want the spread of possible x-bars to be really, really small around this value of mu as n gets larger."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.590491,
+      "end": 5.657018,
+      "text": " That spread, of course, is related to the variance of this uh of this x-bar quantity."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.657018,
+      "end": 5.692898,
+      "text": " So now let's talk about what's the variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.692898,
+      "end": 5.702615,
+      "text": " of x bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.702615,
+      "end": 5.709342,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.709342,
+      "end": 5.779606,
+      "text": " Variance of x bar tells me how good this estimate is for increasing sample size, little m."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.779606,
+      "end": 5.786333,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.786333,
+      "end": 5.79306,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.79306,
+      "end": 5.821465,
+      "text": " This result makes intuitive sense."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.821465,
+      "end": 5.856597,
+      "text": " Now let's talk about the variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.856597,
+      "end": 5.899952,
+      "text": " So I'm going to actually prove a slight approximation."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.899952,
+      "end": 5.950781,
+      "text": " What I'm going to write down is not the Exact variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 5.950781,
+      "end": 6.033753,
+      "text": " It's an approximation to the variance of x bar, making an assumption that each of these x's is independent."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.033753,
+      "end": 6.07038,
+      "text": " Now, remember we sampled without replacement."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.07038,
+      "end": 6.122704,
+      "text": " So every time I drew a sample, my population got a little smaller."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.122704,
+      "end": 6.185493,
+      "text": " That technically builds in a small amount of dependence between these variables."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.185493,
+      "end": 6.275192,
+      "text": " But for really, really big n, for really, really big populations, you can kind of assume that these are independent."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.275192,
+      "end": 6.311819,
+      "text": " And that's what I'm going to write down here."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.311819,
+      "end": 6.381336,
+      "text": " And then I'm going to write down the correction for finite n, for finite population size."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.381336,
+      "end": 6.405256,
+      "text": " So this is an approximation."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.405256,
+      "end": 6.462065,
+      "text": " uh, this equals, again, I'm going to plug in this expression into x bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.462065,
+      "end": 6.536814,
+      "text": " This equals the variance of the sum, var of 1 over n times x 1 plus dot dot dot plus x little n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.536814,
+      "end": 6.626513,
+      "text": " And I'm just going to again remind you, this is um this is if if these are independent samples, then I can say this."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.626513,
+      "end": 6.649685,
+      "text": " This is um Actually, sorry."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.649685,
+      "end": 6.721444,
+      "text": " If they're independent samples, then I can split these into the sum of a bunch of variances."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.721444,
+      "end": 6.773768,
+      "text": " So I'll wait to write down my independence assumption in a minute."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.773768,
+      "end": 6.79096,
+      "text": " um, so my 1 over n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.79096,
+      "end": 6.817122,
+      "text": " pops out as a 1 over n squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.817122,
+      "end": 6.887386,
+      "text": " That's how variance of a constant times a variable, you can pop that constant squared out."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.887386,
+      "end": 6.914296,
+      "text": " So this equals 1 over n squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 6.914296,
+      "end": 7.010722,
+      "text": " times the variance of this sum, and that is the sum of the individual variances, that is var X1 plus dot dot dot plus var Xn."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.010722,
+      "end": 7.036137,
+      "text": " Now I've used this assumption."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.036137,
+      "end": 7.068279,
+      "text": " This is true if my X's are independent."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.068279,
+      "end": 7.160968,
+      "text": " And that's true for very, very large population size and much, much greater than 1, like n a million or 100000 or 10000."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.160968,
+      "end": 7.198343,
+      "text": " This is going to be a very good approximation."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.198343,
+      "end": 7.283557,
+      "text": " Technically, there is joint Covariance between these variables, and so this step is actually not exactly true."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.283557,
+      "end": 7.353074,
+      "text": " It's really kind of, this is approximately equal to this, for very large population size."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.353074,
+      "end": 7.374004,
+      "text": " So, be on the watch for."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.374004,
+      "end": 7.406894,
+      "text": " me making those kinds of approximations."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.406894,
+      "end": 7.456976,
+      "text": " Again, we're trying to compute the variance of our sample mean."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.456976,
+      "end": 7.485381,
+      "text": " We want that variance to be small."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.485381,
+      "end": 7.57508,
+      "text": " It's equal now approximately to 1 over n squared times the sum of the variances of all of those individual elements."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.57508,
+      "end": 7.652072,
+      "text": " And the sum of those variances, each of those variances are the population variance, sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.652072,
+      "end": 7.735791,
+      "text": " So I can write this now as, you know, each of these, this is just, let's say, this is n times sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.735791,
+      "end": 7.803813,
+      "text": " And so this whole thing is approximately equal to n over n squared times sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.803813,
+      "end": 7.829975,
+      "text": " So that's sigma squared over n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.829975,
+      "end": 7.880804,
+      "text": " And actually, this is the result from the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.880804,
+      "end": 7.942846,
+      "text": " So I want you to go back and and check out that central limit theorem uh video."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.942846,
+      "end": 7.983211,
+      "text": " This is The result from the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 7.983211,
+      "end": 8.124487,
+      "text": " um, that that if you have the sum of a bunch of independent random variables, each with their own variance sigma squared, then the sum of those variables would have um this uh variance."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.124487,
+      "end": 8.178306,
+      "text": " Okay, so this Is actually all coming from the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.178306,
+      "end": 8.210448,
+      "text": " This is, I guess, law of large numbers."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.210448,
+      "end": 8.235863,
+      "text": " This is central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.235863,
+      "end": 8.24259,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.24259,
+      "end": 8.273985,
+      "text": " Now, I'll show this in the next video."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.273985,
+      "end": 8.334532,
+      "text": " I'll actually go through the gory details of deriving this in the next video."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.334532,
+      "end": 8.395826,
+      "text": " But remember, this is only true for very, very large n, very large population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.395826,
+      "end": 8.449645,
+      "text": " So for finite uh population size, big N, technically this var X bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.449645,
+      "end": 8.511687,
+      "text": " There is a correction, and again, I'm going to derive this in the next lecture."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.511687,
+      "end": 8.530374,
+      "text": " There's a correction."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.530374,
+      "end": 8.590173,
+      "text": " It's sigma squared over n times 1 minus little n minus 1 over big n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.590173,
+      "end": 8.68062,
+      "text": " Okay, and again, this is approximately equal to sigma squared over little n when uh little n is much less than big N."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.68062,
+      "end": 8.71052,
+      "text": " When I have a really big population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.71052,
+      "end": 8.827129,
+      "text": " um, and my sample size is small compared to that really big population, then I recover this this very, very good approximation to the variance of X bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.827129,
+      "end": 8.894403,
+      "text": " So for small populations and small samples, you need this this finite size correction."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.894403,
+      "end": 8.963172,
+      "text": " Most of the time we're going to end up using this result from the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 8.963172,
+      "end": 9.043901,
+      "text": " We're going to assume that our sample mean X bar is a normally distributed random variable with mean mu."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.043901,
+      "end": 9.132105,
+      "text": " And variance sigma squared over n, where sigma squared and mu are the variance and mean of our overall population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.132105,
+      "end": 9.179197,
+      "text": " So this x bar tells us a lot about this unknown population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.179197,
+      "end": 9.301786,
+      "text": " So measuring this x bar, measuring all of this sample, taking this random sample and computing this x bar, the sample mean, tells me a ton about the population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.301786,
+      "end": 9.41092,
+      "text": " And as n gets bigger and bigger and bigger, this variance gets smaller and smaller and smaller, meaning we converge uh to the true population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.41092,
+      "end": 9.442315,
+      "text": " mean with a relatively small sample n."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.442315,
+      "end": 9.462497,
+      "text": " Okay, super cool stuff."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.462497,
+      "end": 9.511084,
+      "text": " In the next lecture, this is going to be a technical lecture."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.511084,
+      "end": 9.575368,
+      "text": " I'm actually going to derive this finite n correction uh to the variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.575368,
+      "end": 9.702442,
+      "text": " It's pretty technical, you can probably skip it if you like, but if you want to know where it comes from, um I'll actually write this out in terms of the covariances."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.702442,
+      "end": 9.745049,
+      "text": " um, for the shrinking without replacement population."
+    },
+    {
+      "number": "12",
+      "title": "3_Random Sampling in Statistics Expected Value and Variance of the Sample Mean.mp3",
+      "start": 9.745049,
+      "end": 9.76,
+      "text": " Okay, thank you."
+    }
+  ]
+}

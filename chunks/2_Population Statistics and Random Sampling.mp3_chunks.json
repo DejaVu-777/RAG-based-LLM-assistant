@@ -1,0 +1,1936 @@
+{
+  "chunks": [
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0,
+      "end": 0.007542,
+      "text": " Welcome back."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.007542,
+      "end": 0.059006,
+      "text": " So we're just starting to talk about statistics, and we've introduced a lot of probability in previous lectures."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.059006,
+      "end": 0.145075,
+      "text": " Now, instead of having a model for the probability of some event happening, what we're going to do is collect data and see if we can infer things about that unknown probability distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.145075,
+      "end": 0.210293,
+      "text": " So the first uh kind of Piece of the statistics puzzle that I'm going to present to you is the notion of randomly sampling from a distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.210293,
+      "end": 0.279947,
+      "text": " Sometimes this is called survey sampling, uh because this is how you would, for example, let's say you wanted a distribution of the heights of Americans."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.279947,
+      "end": 0.315883,
+      "text": " You could go randomly sample a few thousand Americans, measure their heights."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.315883,
+      "end": 0.359361,
+      "text": " And hopefully you could say something about the much larger population from that small sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.359361,
+      "end": 0.375776,
+      "text": " Same idea with political polling."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.375776,
+      "end": 0.430789,
+      "text": " You don't want to ask, you know, and you can't ask all, you know, 300000000 people what their political preferences are."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.430789,
+      "end": 0.518189,
+      "text": " So you try to do some random sampling of the population and you use that to infer, um, the the things about the larger population that you would like to know, but it's too expensive to measure."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.518189,
+      "end": 0.553682,
+      "text": " Okay, and so that's the notion here, is that there is some large population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.553682,
+      "end": 0.574534,
+      "text": " I'm going to write this uh this some large."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.574534,
+      "end": 0.610914,
+      "text": " population, and there are actual values for all n of those population numbers."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.610914,
+      "end": 0.708518,
+      "text": " If if this is the the height of Americans, there would be a very large n, hundreds of millions of people, and each of these x's would be an actual height of each of those people, probably measured in feet and inches."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.708518,
+      "end": 0.744011,
+      "text": " If this was Europeans, we'd measure it in, you know, meters and millimeters."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.744011,
+      "end": 0.748004,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.748004,
+      "end": 0.814996,
+      "text": " Okay, so there is a large population, and the idea is that what we're going to do is we're going to sample a small subset of that large population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.814996,
+      "end": 0.831855,
+      "text": " So we're going to create a sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.831855,
+      "end": 0.917037,
+      "text": " Of that uh of that population, and we're going to sample a smaller little n number of those people and and ask them a question or measure their height or whatever we're trying to to infer."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 0.917037,
+      "end": 1.00355,
+      "text": " And each of those samples now is going to be a random variable because I randomly choose one of these big N people and I ask them, and so there's some randomness to how I generate the sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.00355,
+      "end": 1.070542,
+      "text": " So I'm going to generate a set of random variables, big X 1 through big X little n, where little n is the size of my generally much smaller sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.070542,
+      "end": 1.110915,
+      "text": " Okay, so my sample size is small compared to my population, which is often much larger."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.110915,
+      "end": 1.136203,
+      "text": " um, and my samples are actually random variables now."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.136203,
+      "end": 1.140196,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.140196,
+      "end": 1.208519,
+      "text": " So I should probably say, I'm going to walk through kind of some theory about how these sample distributions and population distributions are related."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.208519,
+      "end": 1.276398,
+      "text": " Then we're actually going to fire up some Python code and generate some data and play around with it and see if our intuition for these things holds."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.276398,
+      "end": 1.280391,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.280391,
+      "end": 1.355813,
+      "text": " So the idea behind pretty much all of of statistics really is, can I infer something about a larger population or an underlying process from a smaller sample of data?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.355813,
+      "end": 1.374447,
+      "text": " So this means data, sample means data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.374447,
+      "end": 1.4197,
+      "text": " And these um x's are are random variables because I'm randomly sampling them from this population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.4197,
+      "end": 1.423693,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.423693,
+      "end": 1.448981,
+      "text": " um Now, things we want to tell about this population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.448981,
+      "end": 1.483143,
+      "text": " The distribution might be something like a Gaussian, normal distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.483143,
+      "end": 1.569212,
+      "text": " For things like height, um and maybe I would only want to characterize its mean and its standard deviation, um or this population might have a really kind of gnarly Probability distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.569212,
+      "end": 1.610472,
+      "text": " But the mean and variance and standard deviation are still going to be useful quantities."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.610472,
+      "end": 1.627775,
+      "text": " So I'm just going to write that up."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.627775,
+      "end": 1.655725,
+      "text": " That generally speaking, I'm still going to want some mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.655725,
+      "end": 1.679682,
+      "text": " uh and some some variance uh of this distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.679682,
+      "end": 1.747561,
+      "text": " And similarly down here, I can compute a sample mean, a mean of the sample data and the variance of this sample data and try to relate them or infer."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.747561,
+      "end": 1.766195,
+      "text": " uh these larger population statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.766195,
+      "end": 1.781723,
+      "text": " And this is just the the intro."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.781723,
+      "end": 1.808342,
+      "text": " There's going to be a lot more um building on this idea."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.808342,
+      "end": 1.812335,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.812335,
+      "end": 1.858475,
+      "text": " Okay, so let's actually just write down what we mean by the population mean and population variance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.858475,
+      "end": 1.87489,
+      "text": " These are pretty easy to compute."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.87489,
+      "end": 1.94765,
+      "text": " So the population mean, um so let's say population What we're going to write, we're going to have mu equals literally just the average over all of these values."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.94765,
+      "end": 1.959629,
+      "text": " We average them all up."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.959629,
+      "end": 1.973382,
+      "text": " Okay, so it's 1 over big N."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 1.973382,
+      "end": 2.003551,
+      "text": " That's how many, you know, elements there are in the population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.003551,
+      "end": 2.026177,
+      "text": " People were, you know, in the whole population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.026177,
+      "end": 2.052353,
+      "text": " Sum from i equals 1 to big N of these little x sub i's."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.052353,
+      "end": 2.058564,
+      "text": " That's it."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.058564,
+      "end": 2.072317,
+      "text": " That's the population mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.072317,
+      "end": 2.092282,
+      "text": " It's just an average over the population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.092282,
+      "end": 2.18545,
+      "text": " And the standard deviation, the population standard deviation sigma squared, this is kind of just like what we define for probability density functions for PDFs, but here we're doing it over this this data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.18545,
+      "end": 2.238245,
+      "text": " We assume our data, our distribution is an actual set of of numbers, not just a function for a probability density."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.238245,
+      "end": 2.302575,
+      "text": " So sigma squared now is 1 over n times the sum again from i equals 1 to little n of the squared deviation of each of these x's from the mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.302575,
+      "end": 2.311448,
+      "text": " So x i minus mu."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.311448,
+      "end": 2.320765,
+      "text": " quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.320765,
+      "end": 2.390419,
+      "text": " Okay, this is kind of exactly how we define variance for a probability density function, but now we're doing the sum over data and the mean of that data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.390419,
+      "end": 2.482256,
+      "text": " And I'll write down just maybe in uh in kind of orange here, that this also equals uh 1 over n times the sum from i equals 1 to n of the square of each of these little x i's minus the square of the mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.482256,
+      "end": 2.496897,
+      "text": " Okay, so the sum uh 1 over n."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.496897,
+      "end": 2.543037,
+      "text": " Yeah, I guess that 1 over n multiplies both of these, and I take the sum just over this x i squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.543037,
+      "end": 2.549692,
+      "text": " Okay, good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.549692,
+      "end": 2.590508,
+      "text": " um, or actually no, it's all of this x i squared minus mu squared uh is in the sum here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.590508,
+      "end": 2.633099,
+      "text": " So anyway, this is uh another expression and just like in variance we kind of expand it out."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.633099,
+      "end": 2.672584,
+      "text": " um, you know, we we we expanded this out into all of its terms and canceled some out."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.672584,
+      "end": 2.692549,
+      "text": " You can do the same thing here with data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.692549,
+      "end": 2.720943,
+      "text": " I want you to just convince yourself that this is also true."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.720943,
+      "end": 2.724936,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.724936,
+      "end": 2.744013,
+      "text": " So these are the population statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.744013,
+      "end": 2.764421,
+      "text": " Maybe I'll just say population statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.764421,
+      "end": 2.787935,
+      "text": " And we also can write down the sample statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.787935,
+      "end": 2.832744,
+      "text": " And what we're going to try to do is relate the sample statistics to those population statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.832744,
+      "end": 2.8638,
+      "text": " So the sample statistics are similarly almost identically defined."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.8638,
+      "end": 2.889532,
+      "text": " So our sample Statistics are defined as the following."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.889532,
+      "end": 2.931679,
+      "text": " So we're not going to use this variable mu or sigma squared because those are already used."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.931679,
+      "end": 2.968946,
+      "text": " So instead, what we're going to do is we're going to call the mean of my sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.968946,
+      "end": 2.982699,
+      "text": " We're going to call this x."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 2.982699,
+      "end": 3.039931,
+      "text": " bar, sorry my marker squeaky, x bar is similarly just the sum from uh the the average of all of these these sample variables."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.039931,
+      "end": 3.082078,
+      "text": " So it's 1 over little n times the sum i equals 1 to little n of all of my random variables."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.082078,
+      "end": 3.107366,
+      "text": " Okay, so it's just the average of my random variable."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.107366,
+      "end": 3.138866,
+      "text": " So, you can imagine what we do is we actually grab a random sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.138866,
+      "end": 3.184119,
+      "text": " So now these are numbers, and I can average all of those numbers just like I did in my population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.184119,
+      "end": 3.221386,
+      "text": " And similarly, I can define the sample variance, this kind of sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.221386,
+      "end": 3.260428,
+      "text": " We're going to call it hat because it's not sigma squared, it's the sample variance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.260428,
+      "end": 3.323427,
+      "text": " This is going to equal 1 over little n, sum i equals 1 to uh not not infinity, little n, um of x i minus the sample mean quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.323427,
+      "end": 3.32742,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.32742,
+      "end": 3.350934,
+      "text": " Ah, that looks pretty bad, but that's a little n."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.350934,
+      "end": 3.386427,
+      "text": " We're not sampling to infinity because our sample is never infinitely large."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.386427,
+      "end": 3.393526,
+      "text": " It's finite."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.393526,
+      "end": 3.404174,
+      "text": " And we want to know."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.404174,
+      "end": 3.43035,
+      "text": " Can we, this is something that we don't have access to."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.43035,
+      "end": 3.47649,
+      "text": " We assume that there is some mean and variance of our population, but we don't have access to these."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.47649,
+      "end": 3.525292,
+      "text": " We do have access to these sample statistics, and what we want to do is see what can we infer about these."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.525292,
+      "end": 3.549249,
+      "text": " blue quantities from these pink sample quantities."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.549249,
+      "end": 3.610917,
+      "text": " um Okay, so I'm just about to show you a code of how we actually, um you know, doing an actual example, seeing how these things relate."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.610917,
+      "end": 3.652177,
+      "text": " I just want to write down a couple more facts that are going to be really important here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.652177,
+      "end": 3.698317,
+      "text": " um There are big N, choose little n, possible samples, possible samples, uh possible random samples."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.698317,
+      "end": 3.718725,
+      "text": " And we say that each uh is equally likely."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.718725,
+      "end": 3.737802,
+      "text": " Now, of course, that's not really true."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.737802,
+      "end": 3.799914,
+      "text": " If you're trying to poll, um, you know, Americans about their voter preferences, clearly there are biases in how you draw these samples."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.799914,
+      "end": 3.839843,
+      "text": " If you go sample from a public library, you're going to get a different cross-section."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.839843,
+      "end": 3.875336,
+      "text": " If you call people On phones, you're going to get a different cross section."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.875336,
+      "end": 3.917927,
+      "text": " There's all of these these biases that are built into to actual polling and actual sampling."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.917927,
+      "end": 3.970278,
+      "text": " We're going to kind of gloss over all of that and just assume that all of these random samples are equally likely."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 3.970278,
+      "end": 4.00444,
+      "text": " It's equally it's easy to randomly access a sub sample of the population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.00444,
+      "end": 4.008433,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.008433,
+      "end": 4.011539,
+      "text": " um."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.011539,
+      "end": 4.031947,
+      "text": " And this is called simple random sampling."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.031947,
+      "end": 4.055461,
+      "text": " So this is called, called simple random sampling."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.055461,
+      "end": 4.074095,
+      "text": " This is called simple random sampling."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.074095,
+      "end": 4.144636,
+      "text": " And essentially that also, there's another assumption here, which is every time I draw one sample X1, my population to draw from actually gets one smaller."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.144636,
+      "end": 4.182347,
+      "text": " And as I draw my second sample, my population actually gets a little bit smaller."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.182347,
+      "end": 4.207635,
+      "text": " So technically, this is sampling without replacement."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.207635,
+      "end": 4.221832,
+      "text": " This is without replacement."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.221832,
+      "end": 4.283944,
+      "text": " If you have a huge population, um like the the number of Americans, you know, hundreds of millions of people, this effect is negligible."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.283944,
+      "end": 4.357147,
+      "text": " But if you have a much smaller population, if this is a few hundred or a few thousand that you're trying to sample from, this finite uh with without replacement."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.357147,
+      "end": 4.384654,
+      "text": " Sampling does actually start to change your probabilities."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.384654,
+      "end": 4.402844,
+      "text": " So we'll talk about about that later."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.402844,
+      "end": 4.413935,
+      "text": " That's just a detail."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.413935,
+      "end": 4.436118,
+      "text": " And so there are so many questions we can ask."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.436118,
+      "end": 4.49335,
+      "text": " For example, it seems like in the limit that little n goes to big N, this sample mean should converge to the population mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.49335,
+      "end": 4.538603,
+      "text": " So for example, this is a random variable, each of these These x's, big x's, is a random variable."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.538603,
+      "end": 4.576757,
+      "text": " That means that the sample mean and the sample variance are also random variables."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.576757,
+      "end": 4.595391,
+      "text": " They're functions of random variables."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.595391,
+      "end": 4.619792,
+      "text": " So, this has an expectation value and so does this."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.619792,
+      "end": 4.637982,
+      "text": " This has a variance and so does this."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.637982,
+      "end": 4.657503,
+      "text": " So, what is the expected value of x bar?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.657503,
+      "end": 4.66682,
+      "text": " Does it equal mu?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.66682,
+      "end": 4.68989,
+      "text": " Is the expected sample mean the population mean?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.68989,
+      "end": 4.702312,
+      "text": " What about its variance?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.702312,
+      "end": 4.717396,
+      "text": " How tight is that expectation?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.717396,
+      "end": 4.762205,
+      "text": " How how how much, you know, wiggle is there in this sample mean compared to this population mean?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.762205,
+      "end": 4.797254,
+      "text": " And how does that depend on little n and big N and all of these quantities?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.797254,
+      "end": 4.815444,
+      "text": " Really, really interesting questions."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.815444,
+      "end": 4.860253,
+      "text": " They're going to be super useful when we start characterizing populations from sample statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.860253,
+      "end": 4.864246,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.864246,
+      "end": 4.890865,
+      "text": " So now I want to briefly walk you through a Python code."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.890865,
+      "end": 4.948097,
+      "text": " We'll have a more chance to go through this later when we start asking very specific questions and deriving specific answers."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.948097,
+      "end": 4.991132,
+      "text": " We'll use things like the central limit theorem to talk about the distribution of this x bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 4.991132,
+      "end": 5.030174,
+      "text": " uh, spoiler alert, it's going to be normally distributed, this x bar centered at mu."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.030174,
+      "end": 5.058568,
+      "text": " That's going to be a key result uh in the next few lectures."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.058568,
+      "end": 5.076758,
+      "text": " So let's uh let's do some coding now."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.076758,
+      "end": 5.102046,
+      "text": " And I'll point out actually it's kind of interesting."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.102046,
+      "end": 5.118461,
+      "text": " um, I haven't really uh coded up."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.118461,
+      "end": 5.141975,
+      "text": " Probability and statistics for quite a long time."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.141975,
+      "end": 5.168594,
+      "text": " I did most of this when I was a teenager in Mathematica."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.168594,
+      "end": 5.214291,
+      "text": " So I'm a little rusty in probability and statistics in Python, but I knew what I wanted to code up."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.214291,
+      "end": 5.264424,
+      "text": " I knew that I wanted to generate a large population and draw a random samples and calculate these statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.264424,
+      "end": 5.318994,
+      "text": " And in about 5 or 10 minutes with GPT, I was able to get this really good skeleton of a code to illustrate these ideas."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.318994,
+      "end": 5.389535,
+      "text": " So I'm just going to walk you through this, and then I'm going to end, and then we'll dive into these very specific, deeper questions in the next lectures."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.389535,
+      "end": 5.403732,
+      "text": " Okay, so first things first."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.403732,
+      "end": 5.453422,
+      "text": " um, what we're going to do is we're just going to import our basic libraries here, um, NumPy and Matplotlib."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.453422,
+      "end": 5.487584,
+      "text": " Then what we're going to do is this is kind of the core guts of the code."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.487584,
+      "end": 5.524851,
+      "text": " We're going to, I'm going to sample my population out of a Poisson distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.524851,
+      "end": 5.598942,
+      "text": " You can do any distribution and in fact the power of statistics is that this population doesn't have to have a well defined Well-defined, named, nice distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.598942,
+      "end": 5.631773,
+      "text": " It could be some gnarly distribution of voter preferences or whatever."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.631773,
+      "end": 5.729377,
+      "text": " um, but for this example, I'm just going to draw this population out of a Poisson distribution because then we know the answer, it's easy to generate data, and it's easy to play around with these means and variances."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.729377,
+      "end": 5.799918,
+      "text": " Okay, so what we're going to do is we're going to create a Poisson random variable with lambda 10, and we're going to generate a large population of 10000."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.799918,
+      "end": 5.827425,
+      "text": " individuals, 10000 samples from that Poisson distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.827425,
+      "end": 5.851826,
+      "text": " Okay, that's going to be called my data population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.851826,
+      "end": 5.860255,
+      "text": " choice command."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.860255,
+      "end": 5.909501,
+      "text": " So we're going to pull a little n subsample out of my population, and we're going to call that data sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.909501,
+      "end": 5.968064,
+      "text": " And then from this data population and data sample, we can compute the mean, the standard deviation of both of these quantities."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 5.968064,
+      "end": 6.014648,
+      "text": " I should probably have labeled the sample mean is x bar and the sample variance is sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.014648,
+      "end": 6.018641,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.018641,
+      "end": 6.036387,
+      "text": " So that's what this basic code does."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.036387,
+      "end": 6.047035,
+      "text": " Let's just run this."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.047035,
+      "end": 6.067443,
+      "text": " And it should actually pop out the answer."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.067443,
+      "end": 6.101161,
+      "text": " 0186, pretty close to the true value that was used to generate the data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.101161,
+      "end": 6.126449,
+      "text": " um, and we have a population standard deviation here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.126449,
+      "end": 6.148632,
+      "text": " The sample mean, that's a much smaller sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.148632,
+      "end": 6.190779,
+      "text": " The sample mean is very close to the population mean, and the sample standard deviation is."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.190779,
+      "end": 6.220504,
+      "text": " Close but not as close to the population uh standard deviation."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.220504,
+      "end": 6.257771,
+      "text": " Here I'm I'm outputting sigma, not sigma squared, but they're related of course."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.257771,
+      "end": 6.268862,
+      "text": " And how big was my n?"
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.268862,
+      "end": 6.282172,
+      "text": " This was for n equals 200."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.282172,
+      "end": 6.312341,
+      "text": " So that's actually already a pretty big sample of my population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.312341,
+      "end": 6.31944,
+      "text": " 200's a lot."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.31944,
+      "end": 6.407728,
+      "text": " We know from the central limit theorem that n equals about 30 is close to what we need to start getting um some notion of the population, um or some you know some notion that this is going to be."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.407728,
+      "end": 6.452094,
+      "text": " Normally distributed, and we know that as little n increases, these estimates should get better."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.452094,
+      "end": 6.486699,
+      "text": " That's our intuition, and we'll prove that in the next couple of lectures."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.486699,
+      "end": 6.490692,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.490692,
+      "end": 6.50622,
+      "text": " But these are random variables."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.50622,
+      "end": 6.60693,
+      "text": " X bar and sigma hat are random variables, which means that if I redid this random sample over and over and over, if I resampled from this larger population, I'll get slightly different values of X bar and sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.60693,
+      "end": 6.637986,
+      "text": " They will, you know, they'll they'll have their own distributions."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.637986,
+      "end": 6.673922,
+      "text": " So it's pretty easy to actually, you know, generate those distributions here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.673922,
+      "end": 6.690337,
+      "text": " I'm going to do that in a minute."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.690337,
+      "end": 6.724942,
+      "text": " um, I think what I'm going to do first, this is um kind of a a side point."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.724942,
+      "end": 6.754223,
+      "text": " What I'm going to do now is I am going to take my sample mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.754223,
+      "end": 6.791934,
+      "text": " And I'm going to assume that that's the mean value of my my Poisson distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.791934,
+      "end": 6.829201,
+      "text": " And I'm going to generate the best fit Poisson distribution from my sample mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.829201,
+      "end": 6.873123,
+      "text": " And I'm going to plot that against the histogram of my population, my actual sample population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.873123,
+      "end": 6.884214,
+      "text": " Okay, let's run this."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.884214,
+      "end": 6.895305,
+      "text": " This is kind of cool."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.895305,
+      "end": 6.932572,
+      "text": " um, so, so the histogram, the actual histogram here, um, it looks kind of metal."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.932572,
+      "end": 6.948544,
+      "text": " It's got these weird peaks here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.948544,
+      "end": 6.982262,
+      "text": " So it's this is one instance of a Poisson distribution of my population."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 6.982262,
+      "end": 7.012431,
+      "text": " That's my sample, uh sorry, my my population distribution there."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.012431,
+      "end": 7.039938,
+      "text": " And the best fit Poisson from my sample mean is this line."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.039938,
+      "end": 7.066557,
+      "text": " This is the Poisson distribution from my my sample mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.066557,
+      "end": 7.127338,
+      "text": " Okay, so I I took my sample mean, I generated a Poisson distribution, and now I'm just plotting the PDF of that Poisson distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.127338,
+      "end": 7.172591,
+      "text": " Don't ask me why it's called a PMF, I guess that's probability mass function, but I call it a PDF."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.172591,
+      "end": 7.208527,
+      "text": " And you'll notice that they're not perfectly in agreement, but they're close."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.208527,
+      "end": 7.216069,
+      "text": " It's not bad."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.216069,
+      "end": 7.228048,
+      "text": " Okay, this is, this is."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.228048,
+      "end": 7.254667,
+      "text": " Reasonable agreement between my fit and the actual data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.254667,
+      "end": 7.289272,
+      "text": " And at the very top of this code, actually you can see it right down here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.289272,
+      "end": 7.328757,
+      "text": " This code has a specific random seed of 42, and so that is to make this reproducible."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.328757,
+      "end": 7.362919,
+      "text": " You can run this over and over and over and get exactly the same results."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.362919,
+      "end": 7.447657,
+      "text": " If you change that random seed or if you omit that line, then the population will and sample will also change from run to run and you'll get different agreements between these two curves."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.447657,
+      "end": 7.521748,
+      "text": " Okay, so what I really want to do again, because x bar and sigma hat are themselves random variables, is I want to repeat this process of randomly drawing samples."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.521748,
+      "end": 7.574987,
+      "text": " I want to repeat this a bunch of times, and I want to see how does x bar change from random sample to random sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.574987,
+      "end": 7.598501,
+      "text": " Now, in the real world, you don't get to do that."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.598501,
+      "end": 7.614029,
+      "text": " You just get one random sample."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.614029,
+      "end": 7.629557,
+      "text": " Maybe this is really expensive."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.629557,
+      "end": 7.656176,
+      "text": " Maybe this costs a million dollars to collect this data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.656176,
+      "end": 7.687232,
+      "text": " You don't get to do it a bunch of times to look at its statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.687232,
+      "end": 7.733372,
+      "text": " So what we're going to do later is calculate what the statistics of x bar are from first principles."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.733372,
+      "end": 7.811456,
+      "text": " But here I'm just going to show you a plot because we can, in this cheap Simulation example, we can generate lots of these random samples and generate statistics for x bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.811456,
+      "end": 7.815449,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.815449,
+      "end": 7.878892,
+      "text": " This is, you know, an idea that's pretty powerful that in simulation, there's a lot of things we can do that we can't do in the real world."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 7.878892,
+      "end": 8.016426,
+      "text": " Okay, so in this uh version of the code here, what we're going to do, same basic preamble, but now what we're going to do is for, we're going to write a for loop and we're going to generate a bunch of random samples a bunch of times and we're going to compute these statistics over and over and over again."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.016426,
+      "end": 8.053249,
+      "text": " So I think my little value of m here is 100, so I'm going to do this 100 times."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.053249,
+      "end": 8.071439,
+      "text": " I'm going to draw 100 random samples."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.071439,
+      "end": 8.089629,
+      "text": " And here I'm using a smaller n of 30."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.089629,
+      "end": 8.111368,
+      "text": " So these are small random samples of size 30."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.111368,
+      "end": 8.161945,
+      "text": " And I'm going to generate 100 of these random samples and look at the statistics or the distribution of x bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.161945,
+      "end": 8.194332,
+      "text": " And interestingly, this is what we get for the distribution of x bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.194332,
+      "end": 8.292824,
+      "text": " Now, it's unclear from this exact example exactly what this distribution is, but we're going to show soon that this is the distribution you get from the standard norm, sorry, not standard normal, a normal distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.292824,
+      "end": 8.321662,
+      "text": " X bar is a normally distributed random variable with mean mu."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.321662,
+      "end": 8.342958,
+      "text": " You can see that its mean value is about 10."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.342958,
+      "end": 8.434351,
+      "text": " um, so X bar is a random variable that has that's normally distributed with a mean of mu, and we'll calculate uh what its standard deviation is as a function of, you know, little n and things like that."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.434351,
+      "end": 8.472949,
+      "text": " So we'll see that as as little n gets bigger, this distribution should get tighter."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.472949,
+      "end": 8.495132,
+      "text": " In fact, I think I can probably plot that now."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.495132,
+      "end": 8.505336,
+      "text": " Look at the bounds."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.505336,
+      "end": 8.516427,
+      "text": " This is from 8 to 11."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.516427,
+      "end": 8.535061,
+      "text": " If I change this n to 200 like before."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.535061,
+      "end": 8.556357,
+      "text": " We'll see that the bounds got a lot tighter."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.556357,
+      "end": 8.559019,
+      "text": " 4."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.559019,
+      "end": 8.590075,
+      "text": " So the kind of variance of my estimate of x bar got a lot tighter."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.590075,
+      "end": 8.627342,
+      "text": " It got a lot closer to mu when I increased the size of little n, my sample size."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.627342,
+      "end": 8.67082,
+      "text": " So these are the kinds of things you can do in simulation, really, really powerful ideas here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.67082,
+      "end": 8.703651,
+      "text": " Okay, but the idea is that this starts to become normally distributed."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.703651,
+      "end": 8.750235,
+      "text": " um, I actually don't like my uh seed of 42, so I'm just going to remove this and try to run it again."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.750235,
+      "end": 8.777742,
+      "text": " And I'm going to use a larger population of uh 10000 here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.777742,
+      "end": 8.785728,
+      "text": " Let's do this."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.785728,
+      "end": 8.800369,
+      "text": " And this is another instance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.800369,
+      "end": 8.816784,
+      "text": " And if I run it again, let's see."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.816784,
+      "end": 8.855382,
+      "text": " uh, I'll get an even another instance of this this random uh random variable X bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.855382,
+      "end": 8.90729,
+      "text": " And the last thing I'll show you, now I'm I'm I'm kind of hinting at things I'm going to do in the next lectures."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.90729,
+      "end": 8.96186,
+      "text": " I said that this x bar is a Gaussian, uh normally distributed random variable with mean mu and some standard deviation."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.96186,
+      "end": 8.980937,
+      "text": " So we can actually compute that normal."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 8.980937,
+      "end": 9.053253,
+      "text": " Okay, so this is the normal approximation based on something called the standard error, which is the population standard deviation divided by square root of n."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.053253,
+      "end": 9.107379,
+      "text": " And we can compare this distribution here of of x bars to the the central limit theorem normal approximation to x bar."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.107379,
+      "end": 9.12202,
+      "text": " And this is what we get here."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.12202,
+      "end": 9.212082,
+      "text": " So you see in yellow, this is the central limit theorem approximation of a Gaussian, and blue is the actual distribution of X bar doing this random sampling a bunch of times to get this distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.212082,
+      "end": 9.244025,
+      "text": " Okay, so let's uh kind of zoom out here, just um kind of going back."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.244025,
+      "end": 9.293715,
+      "text": " We have this notion that we have a large population, some large population, and it has its own distribution."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.293715,
+      "end": 9.31856,
+      "text": " We don't know what that distribution is necessarily."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.31856,
+      "end": 9.332313,
+      "text": " We might, but we might not."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.332313,
+      "end": 9.350503,
+      "text": " And it has its own mean and variance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.350503,
+      "end": 9.435241,
+      "text": " If I can't actually measure all of those variables, I might take a random subsample, a random sample of a much smaller number, little n, and I compute its sample mean and sample variance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.435241,
+      "end": 9.479607,
+      "text": " And what I want to do is say things about the population mean and variance from the sample mean."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.479607,
+      "end": 9.488924,
+      "text": " uh, and variance."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.488924,
+      "end": 9.512438,
+      "text": " And we're going to use the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.512438,
+      "end": 9.527966,
+      "text": " We're going to use simulations."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.527966,
+      "end": 9.531072,
+      "text": " um."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.531072,
+      "end": 9.594515,
+      "text": " And we're going to use things that we learned in probability before to say things about the population in terms of these sample statistics."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.594515,
+      "end": 9.641543,
+      "text": " Very, very powerful idea, cornerstone of modern data analysis, also a cornerstone of machine learning."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.641543,
+      "end": 9.657071,
+      "text": " Think about this, this is data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.657071,
+      "end": 9.708979,
+      "text": " That you're sampling and you're trying to build some model of a larger, more complex distribution from that data."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.708979,
+      "end": 9.737373,
+      "text": " This is very, very much related to machine learning as well."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.737373,
+      "end": 9.753788,
+      "text": " Okay, all of that coming up soon."
+    },
+    {
+      "number": "12",
+      "title": "2_Population Statistics and Random Sampling.mp3",
+      "start": 9.753788,
+      "end": 9.76,
+      "text": " Thank you."
+    }
+  ]
+}

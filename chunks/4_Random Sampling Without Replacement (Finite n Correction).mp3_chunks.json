@@ -1,0 +1,963 @@
+{
+  "chunks": [
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0,
+      "end": 0.016365,
+      "text": " Welcome back."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.016365,
+      "end": 0.227179,
+      "text": " In the last lecture, we showed that when we're looking at a sample, a random sample of a large population, you can look at the sample mean, which means the average of all of your samples, and that sample mean x bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.227179,
+      "end": 0.357133,
+      "text": " Will have an expected value which is equal to the population mean, and we also computed the variance of this random variable X bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.357133,
+      "end": 0.542919,
+      "text": " And showed that the random variable X bar has a variance which is approximately equal to sigma squared over n, where sigma squared is the population variance and n is the size of my sample."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.542919,
+      "end": 0.579499,
+      "text": " Little n is the size of my sample."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.579499,
+      "end": 0.774911,
+      "text": " And this is useful because what this means is that if I have a big population, I can kind of draw a random sub-sample and say something useful about that population in terms of the sample mean x bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.774911,
+      "end": 0.988613,
+      "text": " Okay, and last time I mentioned that this formula for the variance of x bar being sigma squared over little n is an approximation for very, very large populations when big n, the size of my population, is really large."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 0.988613,
+      "end": 1.032894,
+      "text": " And today, this is a very technical video."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.032894,
+      "end": 1.11953,
+      "text": " I'm going to show you how to compute the the um variance of x bar, not assuming large."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.11953,
+      "end": 1.24082,
+      "text": " Population size, and we're actually going to get and derive this finite size, finite population size correction term here."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.24082,
+      "end": 1.418905,
+      "text": " So this is kind of a technical video, but I think it's useful to see what assumptions we're making and, you know, how you would actually do this if you had a modest population size."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.418905,
+      "end": 1.620092,
+      "text": " And remember, if the expected value of the sample mean x bar is mu, I want its variance to be as small as possible because that means that there's not much spread in x bar around that expected value of mu."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.620092,
+      "end": 1.704803,
+      "text": " And of course, I want my my sample mean to be a good estimate of my population mean."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.704803,
+      "end": 1.730794,
+      "text": " Okay, so let's dive in."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.730794,
+      "end": 1.926206,
+      "text": " um, the big issue last time was when we wrote down the variance of X bar, we plugged in this sum into this variance, and we made the assumption that the variance of a sum is the sum of the variances."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.926206,
+      "end": 1.99744,
+      "text": " And that's only true if each of these X i's are independent variables."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 1.99744,
+      "end": 2.182263,
+      "text": " But for a small population, every time I I pull one sample, every time I I you know measure one of these members of the population, my population actually gets smaller for the next sample."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.182263,
+      "end": 2.251572,
+      "text": " And then it gets smaller for the next sample and so on and so forth."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.251572,
+      "end": 2.341096,
+      "text": " And that introduces a small covariance between the elements uh of this random sample X i."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.341096,
+      "end": 2.503779,
+      "text": " So I'm going to write down, um, kind of a little lemma that is going to be important when we write down this expanded, more correct version of this variance formula."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.503779,
+      "end": 2.520144,
+      "text": " So the lemma."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.520144,
+      "end": 2.560574,
+      "text": " A lemma is just like a little theorem."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.560574,
+      "end": 2.751173,
+      "text": " A lemma, this lemma is that the covariance of X i with X j, if I have two random variables X i and X j and they're in the same sample, then this covariance is going to equal minus sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.751173,
+      "end": 2.773313,
+      "text": " over big N minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.773313,
+      "end": 2.781977,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.781977,
+      "end": 2.832996,
+      "text": " um, if, this is important, if I does not equal J."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.832996,
+      "end": 2.900379,
+      "text": " If I equals J, then um, then the covariance is just sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.900379,
+      "end": 2.939846,
+      "text": " They're, you know, exactly co-varied."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.939846,
+      "end": 2.960061,
+      "text": " um, uh, and then."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.960061,
+      "end": 2.98894,
+      "text": " How can I understand this?"
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 2.98894,
+      "end": 3.074613,
+      "text": " This is actually a beast to prove and it's it's worse than what I'm just about to do."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.074613,
+      "end": 3.157398,
+      "text": " um and I it's in my notes you can you know I'm going to have a copy of these PDFs."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.157398,
+      "end": 3.197828,
+      "text": " uh, online you can follow the details."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.197828,
+      "end": 3.227669,
+      "text": " You know, this is in books."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.227669,
+      "end": 3.300828,
+      "text": " It's um it's a technical result that you can prove, but it's it's messy."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.300828,
+      "end": 3.362436,
+      "text": " I want to give you the thumbnail sketch of why this is true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.362436,
+      "end": 3.386501,
+      "text": " The thumbnail sketch."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.386501,
+      "end": 3.43752,
+      "text": " Is basically, um, if you know, if X i is sampled."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.43752,
+      "end": 3.488539,
+      "text": " And let's say X i equals one of these little x's."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.488539,
+      "end": 3.535707,
+      "text": " Then new population is um has size n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.535707,
+      "end": 3.564586,
+      "text": " It's a little bit smaller."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.564586,
+      "end": 3.647371,
+      "text": " And the value of this random variable is less likely for the next random variable."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.647371,
+      "end": 3.824493,
+      "text": " I've already, if this one, you know, let's say that I'm polling people and they can say yes, they're going to vote for this person or no, they're not going to vote for this person."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.824493,
+      "end": 3.8784,
+      "text": " If I've already sampled someone that was a yes vote."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.8784,
+      "end": 3.949634,
+      "text": " The pool of yes votes is a little bit smaller for the next sample x j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.949634,
+      "end": 3.993915,
+      "text": " um, and the probabilities change a little."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 3.993915,
+      "end": 4.057448,
+      "text": " And that's as much as I want to tell you about this right now."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.057448,
+      "end": 4.087289,
+      "text": " This is just the intuition."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.087289,
+      "end": 4.11328,
+      "text": " um, this lemma is true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.11328,
+      "end": 4.133495,
+      "text": " You can prove it."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.133495,
+      "end": 4.156598,
+      "text": " It's kind of a mess."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.156598,
+      "end": 4.217243,
+      "text": " You have to do a lot of conditional probabilities to do it."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.217243,
+      "end": 4.27115,
+      "text": " And, you know, maybe I'll do that in a future video."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.27115,
+      "end": 4.411692,
+      "text": " But just take for granted that the covariance between these, there is a small, very small, this is a very small covariance because n is still."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.411692,
+      "end": 4.494477,
+      "text": " Bigger, you know, and is big N is still, we assume that my population is not tiny."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.494477,
+      "end": 4.572449,
+      "text": " So this is still, you know, sigma squared divided by a relatively big number."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.572449,
+      "end": 4.617692,
+      "text": " So the covariance between 2 random samples."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.617692,
+      "end": 4.630206,
+      "text": " is small."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.630206,
+      "end": 4.663898,
+      "text": " Okay, let's get into the proof."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.663898,
+      "end": 4.714917,
+      "text": " So we want very uh the the the variance of X bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.714917,
+      "end": 4.753422,
+      "text": " And so variance of X bar, Var X bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.753422,
+      "end": 4.806366,
+      "text": " Technically is the covariance of X bar with itself."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.806366,
+      "end": 4.862198,
+      "text": " This equals covariance of the sample mean with itself."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.862198,
+      "end": 4.903591,
+      "text": " And here I'm going to plug in this sum."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.903591,
+      "end": 4.97675,
+      "text": " I'm going to plug in the sum into both of these terms of the covariance."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 4.97675,
+      "end": 5.126919,
+      "text": " So this equals The covariance of 1 over n, sum i equals 1 to little n of x i, 1 over n, sum, I'm going to change the the index from i to j, of little x."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.126919,
+      "end": 5.132695,
+      "text": " J."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.132695,
+      "end": 5.168312,
+      "text": " And now, this is absolutely true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.168312,
+      "end": 5.207779,
+      "text": " There's no approximations being made."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.207779,
+      "end": 5.224144,
+      "text": " This is true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.224144,
+      "end": 5.22992,
+      "text": " e."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.22992,
+      "end": 5.322331,
+      "text": " if n is really, really big, then, um, then this will simplify a lot, um, to this expression."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.322331,
+      "end": 5.374312,
+      "text": " But we're going to assume a small covariance here."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.374312,
+      "end": 5.465761,
+      "text": " Okay, so I can pop each of these 1 over n's out, and this equals uh 1 over n squared times."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.465761,
+      "end": 5.532182,
+      "text": " Now this one I actually can just sum up all of these covariances."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.532182,
+      "end": 5.551434,
+      "text": " This is the sum."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.551434,
+      "end": 5.659247,
+      "text": " um, from i equals 1 to little n, from j equals 1 to little n, of the covariance of every x i with every x j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.659247,
+      "end": 5.6862,
+      "text": " Okay, this is also true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.6862,
+      "end": 5.72663,
+      "text": " This is just a property of covariance."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.72663,
+      "end": 5.795939,
+      "text": " Go back and remind yourself that this is this is possible and legit."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.795939,
+      "end": 5.804603,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.804603,
+      "end": 5.813267,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.813267,
+      "end": 5.906641,
+      "text": " And so now what I'm going to do is I'm going to split this up into the case where i equals j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.906641,
+      "end": 5.978837,
+      "text": " In fact, you know, so they're equal and then we just return a variance."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 5.978837,
+      "end": 6.051996,
+      "text": " And then I'm going to add up all of the cases where i is not equal to j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.051996,
+      "end": 6.092426,
+      "text": " So this equals 1 over n squared times."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.092426,
+      "end": 6.14152,
+      "text": " uh, there are exactly n cases where i equals j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.14152,
+      "end": 6.212754,
+      "text": " So this is the sum from i equals 1 to n of covariance of X i with X i."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.212754,
+      "end": 6.329231,
+      "text": " Plus the sum over all other cases, all n squared minus n, where i does not equal to j, of this covariance of x i x j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.329231,
+      "end": 6.337895,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.337895,
+      "end": 6.383138,
+      "text": " Now, this is where it gets a little easier."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.383138,
+      "end": 6.469774,
+      "text": " This expression here is just, I have n copies of just the variance of X i, of var X i."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.469774,
+      "end": 6.554485,
+      "text": " Because covariance of X i with itself is just the variance, that's how it's defined."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.554485,
+      "end": 6.592027,
+      "text": " And here, I have n times n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.592027,
+      "end": 6.619943,
+      "text": " I have n times n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.619943,
+      "end": 6.676738,
+      "text": " That's how many of these elements there are in the sum."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.676738,
+      "end": 6.787439,
+      "text": " That's how many ways i does not equal to j is n times n minus 1, times this expression here for the covariance."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.787439,
+      "end": 6.877925,
+      "text": " Because all of these covariances are identical actually, they're all equal to this, times."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.877925,
+      "end": 6.925093,
+      "text": " minus sigma squared divided by big N minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.925093,
+      "end": 6.957822,
+      "text": " Okay, times all of this stuff."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.957822,
+      "end": 6.966486,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 6.966486,
+      "end": 7.070449,
+      "text": " And so now I can actually write out this and now it's just a matter of simplifying and adding things up."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.070449,
+      "end": 7.21773,
+      "text": " And of course, var of X i, this is just sigma squared, because we know that the variance of any individual element is the is the population variance."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.21773,
+      "end": 7.348646,
+      "text": " So this equals uh, 1 over n squared times n sigma squared plus uh n little n times n minus 1 over big n minus 1 times sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.348646,
+      "end": 7.432394,
+      "text": " And there's a minus here, so I can probably just uh Oof, this is gonna make a mess."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.432394,
+      "end": 7.476675,
+      "text": " um, but this is a little minus here, okay."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.476675,
+      "end": 7.513255,
+      "text": " So I can pop my sigma squared out."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.513255,
+      "end": 7.545021,
+      "text": " This equals uh sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.545021,
+      "end": 7.589302,
+      "text": " I in fact, I can pop my sigma squared out."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.589302,
+      "end": 7.624919,
+      "text": " And each of these has a little n."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.624919,
+      "end": 7.733695,
+      "text": " I can pop that little n out, so I get sigma squared over n times 1 minus little n minus 1 over big n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.733695,
+      "end": 7.773162,
+      "text": " And I sure hope that's my correction."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.773162,
+      "end": 7.79819,
+      "text": " That is my correction."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.79819,
+      "end": 7.806854,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.806854,
+      "end": 7.815518,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.815518,
+      "end": 7.824182,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.824182,
+      "end": 7.870388,
+      "text": " So that's essentially the correction factor."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.870388,
+      "end": 7.982052,
+      "text": " You Using this lemma, that these XIs and XJs are the slightest bit covariant for a finite population size big N."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 7.982052,
+      "end": 8.062912,
+      "text": " Okay, so this is how you would manipulate these things and get the right answer."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.062912,
+      "end": 8.097566,
+      "text": " um, I still haven't proven this."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.097566,
+      "end": 8.21308,
+      "text": " It's really a mess and I don't think it's worth your time uh for me to go through 2 boards, you know, deriving this."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.21308,
+      "end": 8.234258,
+      "text": " It's in the notes."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.234258,
+      "end": 8.272763,
+      "text": " You can convince yourself it's true."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.272763,
+      "end": 8.279501,
+      "text": " um."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.279501,
+      "end": 8.39309,
+      "text": " If I wanted to just do the absolute barest sketch of why this is true, we can write out the covariance of X i X j."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.39309,
+      "end": 8.570212,
+      "text": " We can write, um, Covariance of X i X j is equal to the expected value of X i and X j of this random variable minus the expectation value of X i times the expectation value of X J."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.570212,
+      "end": 8.636633,
+      "text": " This is mu and this is mu, so this thing is obviously mu squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.636633,
+      "end": 8.745409,
+      "text": " And I'm going to claim this is very hard to compute, but I'm going to claim that it's equal to uh mu squared."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.745409,
+      "end": 8.782951,
+      "text": " minus sigma squared over n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.782951,
+      "end": 8.827232,
+      "text": " Okay, and this thing you can compute this."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 8.827232,
+      "end": 9.080401,
+      "text": " It's a real pain to compute this, but you technically can compute the expected value of the product of 2 random variables and you can go through all the conditional probabilities and and work out that it's equal to this thing, and then you'll get your answer."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.080401,
+      "end": 9.132382,
+      "text": " Okay, it's in the notes, you can do this yourself."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.132382,
+      "end": 9.302766,
+      "text": " But if you take for granted that X_i and X_j have a very small covariance, because if you remove X_i from the population, it changes the probability of X_j in a certain way."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.302766,
+      "end": 9.408654,
+      "text": " If you take for granted this is true, you can get this nice finite n correction to your variance of X bar."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.408654,
+      "end": 9.435607,
+      "text": " Okay, and that's useful."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.435607,
+      "end": 9.740757,
+      "text": " We want to know what the variance of x bar is because we hope that as little n gets large, in fact, as little n gets large, this variance of x bar gets smaller, which is good because that means that as our sample gets bigger, x bar, our sample mean, becomes a better and better estimate of the population mean mu."
+    },
+    {
+      "number": "12",
+      "title": "4_Random Sampling Without Replacement (Finite n Correction).mp3",
+      "start": 9.740757,
+      "end": 9.76,
+      "text": " Okay, thank you."
+    }
+  ]
+}

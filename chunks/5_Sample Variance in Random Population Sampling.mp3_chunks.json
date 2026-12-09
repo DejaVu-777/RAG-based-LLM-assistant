@@ -1,0 +1,921 @@
+{
+  "chunks": [
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0,
+      "end": 0.017044,
+      "text": " Welcome back."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.017044,
+      "end": 0.088226,
+      "text": " Okay, we're talking about random sampling of an unknown population."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.088226,
+      "end": 0.312801,
+      "text": " So we take a random sample of that population, we compute sample statistics like the sample mean and sample variance, and hopefully we can say something about that larger population from properties of that random sample."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.312801,
+      "end": 0.37496,
+      "text": " We've already looked at the sample mean x bar extensively."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.37496,
+      "end": 0.467196,
+      "text": " So we know that the sample mean x bar is an unbiased estimate of the population mean mu."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.467196,
+      "end": 0.585499,
+      "text": " And we also know how the variance of x bar behaves, for example, with the size of the sample and things like that."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.585499,
+      "end": 0.662697,
+      "text": " But we haven't looked very much at the sample variance sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.662697,
+      "end": 0.714831,
+      "text": " We don't really know where this comes into play."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.714831,
+      "end": 0.811078,
+      "text": " For example, does sigma hat squared also provide an estimate of some quantity we care about?"
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.811078,
+      "end": 0.889278,
+      "text": " Is sigma hat squared related to the the population variance sigma squared?"
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.889278,
+      "end": 0.99154,
+      "text": " What else can this tell me about the variance of x bar, the population variance, things like that?"
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 0.99154,
+      "end": 1.129894,
+      "text": " So just like to analyze the sample mean we looked at its expected value and variance, we can do the same thing with sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.129894,
+      "end": 1.191051,
+      "text": " So we're going to start by looking at the expected value."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.191051,
+      "end": 1.275267,
+      "text": " of sigma hat squared, and we're going to see what is it an unbiased estimate of."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.275267,
+      "end": 1.313365,
+      "text": " What is it, what is it estimating?"
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.313365,
+      "end": 1.453725,
+      "text": " And we're going to use this fact here that we can write down sigma hat squared in terms of a sum over my random variables X i and X bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.453725,
+      "end": 1.501848,
+      "text": " So I'm going to use the second formula here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.501848,
+      "end": 1.6001,
+      "text": " This is 1 over little n, the size of my sample, times the sum over every element in my sample."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.6001,
+      "end": 1.7174,
+      "text": " uh, X i minus X bar, the sample mean, quantity squared equals 1 over m sum uh of X i squared minus X bar squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.7174,
+      "end": 1.771539,
+      "text": " Okay, this is actually the expression I want here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.771539,
+      "end": 1.829688,
+      "text": " So, let's just double check that and mess anything up."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.829688,
+      "end": 1.849739,
+      "text": " This is correct."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.849739,
+      "end": 1.929944,
+      "text": " And we're going to take this sum and plug it in to this expected value here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.929944,
+      "end": 1.938967,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 1.938967,
+      "end": 2.009147,
+      "text": " So, I know that I can pop this constant out of the expected value."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.009147,
+      "end": 2.070304,
+      "text": " So it's going to be 1 over n, expected value of this sum."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.070304,
+      "end": 2.149507,
+      "text": " And the expected value of a sum is the sum of all of those expected values."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.149507,
+      "end": 2.199635,
+      "text": " So it's the sum of a bunch of expected values."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.199635,
+      "end": 2.318941,
+      "text": " This is i equals 1 to n, and it's the sum of the expected values of all of these quantities of x i squared minus x."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.318941,
+      "end": 2.334982,
+      "text": " bar squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.334982,
+      "end": 2.344005,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.344005,
+      "end": 2.458298,
+      "text": " And of course I can write this as the expected value of x i squared minus the expected value of x bar squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.458298,
+      "end": 2.507424,
+      "text": " I can split this up into even smaller pieces."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.507424,
+      "end": 2.653799,
+      "text": " So we're going to use a property that, you know, we should be really comfortable with, that was the definition of variance actually down here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.653799,
+      "end": 2.759069,
+      "text": " The variance of a random variable X is the expectation of of X squared minus the expected value of X."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.759069,
+      "end": 2.780123,
+      "text": " quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.780123,
+      "end": 2.812205,
+      "text": " This is different than this."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.812205,
+      "end": 2.872359,
+      "text": " This is the expected value of X, it's its mean, squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.872359,
+      "end": 2.936523,
+      "text": " This is the expected value of the random variable X squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 2.936523,
+      "end": 3.020739,
+      "text": " These are these are different quantities and this is a formula for the variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.020739,
+      "end": 3.050816,
+      "text": " We used this before, okay."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.050816,
+      "end": 3.10295,
+      "text": " So we're going to use that to get an expression."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.10295,
+      "end": 3.158091,
+      "text": " Each of these is an expected value of an X squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.158091,
+      "end": 3.265366,
+      "text": " So each of these we're going to write as a variance plus expected value of quantity X quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.265366,
+      "end": 3.306471,
+      "text": " You'll see when I write it out, okay?"
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.306471,
+      "end": 3.445828,
+      "text": " So this equals, uh, I'm going to give myself a tiny bit more room, 1 over n, sum i equals 1 to little n, of a bunch of Expected values."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.445828,
+      "end": 3.530044,
+      "text": " Now, the expected value of X i squared again is the variance of X i, is var X i."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.530044,
+      "end": 3.582178,
+      "text": " Plus the expected value of X i quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.582178,
+      "end": 3.608245,
+      "text": " That's this term here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.608245,
+      "end": 3.72354,
+      "text": " That's the single expected value of X i squared is variance of X i plus expected value of X i quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.72354,
+      "end": 3.749607,
+      "text": " Minus this thing here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.749607,
+      "end": 3.800738,
+      "text": " Minus same exact thing, variance, var of x bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.800738,
+      "end": 3.854877,
+      "text": " Plus the expected value of x bar quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.854877,
+      "end": 3.8639,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.8639,
+      "end": 3.948116,
+      "text": " Now, why am I making, seems like I'm making my life a lot more complicated here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 3.948116,
+      "end": 4.060404,
+      "text": " But the nice thing is that I know I have an expression for the expected value of any of my random variables."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.060404,
+      "end": 4.162666,
+      "text": " I have an expected value of x bar and I have an expected value, sorry, I have a variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.162666,
+      "end": 4.203771,
+      "text": " I know all three of these quantities."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.203771,
+      "end": 4.260917,
+      "text": " So this is going to be Much much easier to work with."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.260917,
+      "end": 4.26994,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.26994,
+      "end": 4.320068,
+      "text": " um In fact, I also know the variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.320068,
+      "end": 4.37922,
+      "text": " So let's actually write down all of the things we know."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.37922,
+      "end": 4.493513,
+      "text": " The variance of any individual sample x i is the population variance because it's sampled from the population."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.493513,
+      "end": 4.526598,
+      "text": " So this is uh, sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.526598,
+      "end": 4.598783,
+      "text": " The expected value of any X i is mu, so this is mu quantity squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.598783,
+      "end": 4.623847,
+      "text": " This is a mu squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.623847,
+      "end": 4.676983,
+      "text": " The variance of x bar, that was a little nastier."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.676983,
+      "end": 4.810325,
+      "text": " For for finite big n, we have the this expression for var x, which is uh sigma squared over little n times our correction factor."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.810325,
+      "end": 4.858448,
+      "text": " 1 minus little n minus 1 over big n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.858448,
+      "end": 4.879502,
+      "text": " That's var x bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.879502,
+      "end": 4.973743,
+      "text": " We derived that in a few, a few lectures ago, so you can go and, you know, check that out."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 4.973743,
+      "end": 5.04693,
+      "text": " And then the expected value of x bar is again the population mean mu."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.04693,
+      "end": 5.088035,
+      "text": " X bar is an unbiased estimate for mu."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.088035,
+      "end": 5.167238,
+      "text": " So expected value of X bar is mu, and if I square that, I get a mu squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.167238,
+      "end": 5.222379,
+      "text": " So now I can write down this whole expression here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.222379,
+      "end": 5.408857,
+      "text": " This equals 1 over n times the sum i equals 1 to little n of These mu's cancel, so I get a sigma squared minus sigma squared over n times 1 minus little n minus 1 over big N minus 1."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.408857,
+      "end": 5.41788,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.41788,
+      "end": 5.480039,
+      "text": " And the sum, notice that there's no index in here anymore."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.480039,
+      "end": 5.552224,
+      "text": " Every single term in here has the exact same value, this value here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.552224,
+      "end": 5.617391,
+      "text": " So the sum over all of this from 1 to n is just n times this."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.617391,
+      "end": 5.645463,
+      "text": " That cancels out that n."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.645463,
+      "end": 5.78883,
+      "text": " And so this is literally just sigma squared over n times, this guy needs to pick up an n minus 1 minus little n minus 1 over big n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.78883,
+      "end": 5.821915,
+      "text": " Now we're just doing algebra."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.821915,
+      "end": 5.901118,
+      "text": " uh, and that equals sigma squared over n times this correction factor here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.901118,
+      "end": 5.9332,
+      "text": " Okay, so the expected value."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 5.9332,
+      "end": 6.099626,
+      "text": " Of my sample variance is related to my true population variance times, you know, some factor that has to do with the sizes of each of these population and sample."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.099626,
+      "end": 6.141734,
+      "text": " So this is really, really interesting."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.141734,
+      "end": 6.170808,
+      "text": " This this tells me a lot."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.170808,
+      "end": 6.253019,
+      "text": " This means that I could build an unbiased estimator of my population variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.253019,
+      "end": 6.344253,
+      "text": " By essentially taking my sample variance and multiplying it by the inverse factor here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.344253,
+      "end": 6.377338,
+      "text": " That's really, really useful."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.377338,
+      "end": 6.478597,
+      "text": " And in fact, I think I'm going to um to write that down immediately and maybe I'll do it in blue."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.478597,
+      "end": 6.56582,
+      "text": " So if I look at the expected value of, I'm going to just invert this thing somehow."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.56582,
+      "end": 6.587876,
+      "text": " Yeah, of little n."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.587876,
+      "end": 6.670087,
+      "text": " times big N minus 1 over big N times little n minus 1 times sigma hat squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.670087,
+      "end": 6.762323,
+      "text": " You can convince yourself just plug this plug this in and you'll see everything cancels."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.762323,
+      "end": 6.811449,
+      "text": " The expected value of this is our population."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.811449,
+      "end": 6.908698,
+      "text": " Variance or population variance, which means that this quantity here is an unbiased estimate."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.908698,
+      "end": 6.941783,
+      "text": " This is an unbiased estimate."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.941783,
+      "end": 6.962837,
+      "text": " of sigma squared."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 6.962837,
+      "end": 7.129263,
+      "text": " Remember, we're trying to estimate things about the population like its mean and its variance from things we can actually measure from this smaller random sample."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.129263,
+      "end": 7.267617,
+      "text": " And this says that if I have my sample variance, if I multiply it by this correction, I get a good estimate of my population variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.267617,
+      "end": 7.382912,
+      "text": " So this quantity can be useful to estimate the variance of my population if I adjust by this correction factor."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.382912,
+      "end": 7.452089,
+      "text": " And similarly, remember we were looking at the variance of X bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.452089,
+      "end": 7.622526,
+      "text": " So, var x bar, uh that's a really important quantity because it tells us how uh how kind of accurate our our estimate of population mean is if we use the sample mean."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.622526,
+      "end": 7.68669,
+      "text": " So, small variance means this is a very good estimate of mu."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.68669,
+      "end": 7.712757,
+      "text": " The variance of x bar."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.712757,
+      "end": 7.859132,
+      "text": " um could be written as sigma hat squared uh over little n minus 1 times 1 minus and again you can convince yourself um that this is also true."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.859132,
+      "end": 7.922294,
+      "text": " This is just sigma hat squared times uh this quantity here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.922294,
+      "end": 7.987461,
+      "text": " Now remember, we already had an expression for this variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 7.987461,
+      "end": 8.08471,
+      "text": " We said it was sigma squared over little n times 1 minus little n minus 1 over big n minus 1."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.08471,
+      "end": 8.135841,
+      "text": " We already had, you know, this expression here."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.135841,
+      "end": 8.196998,
+      "text": " But this was in terms of the unknown population variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.196998,
+      "end": 8.296252,
+      "text": " If I didn't know that population variance, I couldn't estimate the variation of my sample mean."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.296252,
+      "end": 8.364427,
+      "text": " Here, this is written in terms of something I do have access to."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.364427,
+      "end": 8.389491,
+      "text": " I can calculate this."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.389491,
+      "end": 8.409542,
+      "text": " This is unknown."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.409542,
+      "end": 8.449645,
+      "text": " This I can calculate from my sample."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.449645,
+      "end": 8.617074,
+      "text": " So the sample variance sigma hat squared tells me really, really useful information about the population variance, as long as I multiply it by this inverse factor."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.617074,
+      "end": 8.722344,
+      "text": " And it also tells me something about the variance of my sample mean, which is also very, very useful."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.722344,
+      "end": 8.897793,
+      "text": " Okay, so this is, you can kind of convince yourself that these are true, just plug these in and, you know, write this out on a piece of paper and make sure you believe it."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.897793,
+      "end": 8.93188,
+      "text": " But this is really useful too."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.93188,
+      "end": 8.973988,
+      "text": " So now we've analyzed the sample mean."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 8.973988,
+      "end": 9.067227,
+      "text": " And the sample variance and related that to important properties of things we care about."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.067227,
+      "end": 9.151443,
+      "text": " Now, the only thing we haven't looked at is the variance of the sample variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.151443,
+      "end": 9.18553,
+      "text": " That could be interesting too."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.18553,
+      "end": 9.248692,
+      "text": " You could write out, you know, a formula for that yourself."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.248692,
+      "end": 9.456224,
+      "text": " That might be a cool homework exercise is, you know, just actually write out the the variance of sigma hat squared, and then try to think about how does that actually relate to quantities you care about."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.456224,
+      "end": 9.479283,
+      "text": " Now, spoiler alert."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.479283,
+      "end": 9.739951,
+      "text": " If sigma hat squared tells me something about the population variance, the variance of sigma hat squared is going to tell me something about how good of an estimate that is, how much spread there is between this estimate and the actual population variance."
+    },
+    {
+      "number": "12",
+      "title": "5_Sample Variance in Random Population Sampling.mp3",
+      "start": 9.739951,
+      "end": 9.76,
+      "text": " Okay, thank you."
+    }
+  ]
+}

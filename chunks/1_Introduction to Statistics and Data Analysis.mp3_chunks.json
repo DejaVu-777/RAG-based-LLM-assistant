@@ -1,0 +1,1936 @@
+{
+  "chunks": [
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0,
+      "end": 0.007459,
+      "text": " Welcome back."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.007459,
+      "end": 0.063619,
+      "text": " I'm Steve Brunton from the University of Washington, and this is the 2nd half of a new course on probability and statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.063619,
+      "end": 0.093893,
+      "text": " This is one of my absolute favorite topics in all of mathematics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.093893,
+      "end": 0.106178,
+      "text": " It is incredibly useful."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.106178,
+      "end": 0.213672,
+      "text": " It's up there with calculus, linear algebra, and differential equations as one of the pillars of how we model the real world, especially how we model Systems that are too complex to handle with our kind of classical deterministic uh methods."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.213672,
+      "end": 0.217621,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.217621,
+      "end": 0.255792,
+      "text": " And so this is kind of the overview of the second half of the course on statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.255792,
+      "end": 0.268955,
+      "text": " So we spent a lot of time."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.268955,
+      "end": 0.313708,
+      "text": " By the time this video comes out, you've probably seen that there's a whole series on probability."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.313708,
+      "end": 0.342666,
+      "text": " I'm guessing about 10 hours of lectures on probability theory."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.342666,
+      "end": 0.376889,
+      "text": " And now we're about to launch into kind of the dual problem of statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.376889,
+      "end": 0.395755,
+      "text": " This is where the rubber hits the road."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.395755,
+      "end": 0.43261,
+      "text": " So probability is all about mathematical modeling, combinatorics, distributions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.43261,
+      "end": 0.446211,
+      "text": " It's really elegant theory."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.446211,
+      "end": 0.46771,
+      "text": " um, so I'm actually going to write this down."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.46771,
+      "end": 0.503249,
+      "text": " This is all about modeling uncertainty in the real world and building models."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.503249,
+      "end": 0.519483,
+      "text": " And statistics is all about data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.519483,
+      "end": 0.555899,
+      "text": " Okay, so this is really important for us in the modern machine learning era as."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.555899,
+      "end": 0.602407,
+      "text": " Data scientists, statistics is all about taking data and saying something about the probability model."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.602407,
+      "end": 0.693228,
+      "text": " So probability, you assume you have the model, you assume you have the distribution that's known, and we don't know what the samples or the data are going to look like, but we want to say what is likely."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.693228,
+      "end": 0.707707,
+      "text": " That's a probability problem."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.707707,
+      "end": 0.833628,
+      "text": " The dual of that, the flip side of that, is the statistics problem where now we have data, we assume that samples and data are known, and we want to infer something about the underlying estimating probability, model the parameters of the system, something about the system from data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.833628,
+      "end": 0.867412,
+      "text": " So these of course are kind of dual problems, they're intimately related."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.867412,
+      "end": 0.9069,
+      "text": " And so you need to know these foundational probability concepts to do good statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.9069,
+      "end": 0.954285,
+      "text": " But statistics is really where we start being able to make powerful predictions, decisions, estimations."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.954285,
+      "end": 0.992456,
+      "text": " And again, it is the basis of modern machine learning is statistical data analysis."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.992456,
+      "end": 0.996405,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 0.996405,
+      "end": 1.013078,
+      "text": " So, um This is one of my passions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.013078,
+      "end": 1.020098,
+      "text": " I love this."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.020098,
+      "end": 1.077574,
+      "text": " I learned this, um, you know, over 20 years ago when I was uh at the University of North Texas from uh Doctor John Quintanilla."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.077574,
+      "end": 1.098634,
+      "text": " So I want to give mad shout out to Doctor Q."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.098634,
+      "end": 1.146897,
+      "text": " um again, I'm gonna base a lot of what I'm doing on, you know, what I learned from Doctor Q's notes in uh."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.146897,
+      "end": 1.161815,
+      "text": " The University of North Texas."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.161815,
+      "end": 1.250443,
+      "text": " In fact, I was going back through this the other day, uh brushing up on some topic like random walks or Markov chains, and I actually found one of, I think, the first times I wrote down Eigen Steve."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.250443,
+      "end": 1.327663,
+      "text": " So I think that this might have been, I was sitting in this class, uh Back, you know, when I was 17 years old, I think that might be where Ag and Steve actually comes from."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.327663,
+      "end": 1.366712,
+      "text": " So anyway, um, you know, I want to give a ton of credit to Doctor John Quinton Nilla."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.366712,
+      "end": 1.404006,
+      "text": " um, who taught me essentially everything I know about probability and statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.404006,
+      "end": 1.433402,
+      "text": " So anything interesting and correct I'm saying is probably him."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.433402,
+      "end": 1.470257,
+      "text": " Anything uh incorrect and misleading is probably because this is 20 years later."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.470257,
+      "end": 1.569853,
+      "text": " um, but I'm going to specifically take this modern perspective that what we really want to do is start driving towards big data and really complicated or or nasty probability models that don't belong to the classes of easy."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.569853,
+      "end": 1.630839,
+      "text": " Classical probability models that we have been analyzing, things like normal distributions, exponential, Poisson, et cetera, et cetera."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.630839,
+      "end": 1.739649,
+      "text": " Those are still super useful for tons of real-world problems, but there are other real-world problems where the probability densities don't have a nice analytic closed-form expression and you have to learn them from data using machine learning."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.739649,
+      "end": 1.784402,
+      "text": " So this is all going to build towards that, but we're going to start with foundational statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.784402,
+      "end": 1.790983,
+      "text": " Okay, good."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.790983,
+      "end": 1.824767,
+      "text": " um, so I think I just want to tell you kind of the outline of this class."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.824767,
+      "end": 1.8625,
+      "text": " Again, this was about 10 hours broken into 2 modules of intermediate and advanced."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.8625,
+      "end": 1.882244,
+      "text": " Statistics is going to be about the same."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.882244,
+      "end": 1.912518,
+      "text": " There's going to be kind of a core 5 hours that you need to know."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.912518,
+      "end": 1.925242,
+      "text": " That's kind of the intro."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.925242,
+      "end": 1.980963,
+      "text": " Intermediate, and then there's going to be advanced topics that are, you know, special topics and more, um, more technical."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 1.980963,
+      "end": 2.019573,
+      "text": " So you can kind of pick and choose your own adventure of how much you want to learn."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.019573,
+      "end": 2.048092,
+      "text": " Okay, but I really want to make this as targeted as possible."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.048092,
+      "end": 2.059938,
+      "text": " So if you have 5 hours."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.059938,
+      "end": 2.125312,
+      "text": " I want you to get the best 5 hours of probability or the best 5 hours of statistics that gets you as close to being able to use this as possible."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.125312,
+      "end": 2.145933,
+      "text": " And if you have another 5 hours, go deeper."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.145933,
+      "end": 2.228418,
+      "text": " And after this, there will be a bunch of special topics, things like stochastic differential equations, Markov chains, Monte Carlo, optimization for Bayesian methods, machine learning."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.228418,
+      "end": 2.275364,
+      "text": " There's an unlimited amount of cool stuff, so I'm just going to keep adding for a long time, hopefully."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.275364,
+      "end": 2.287649,
+      "text": " Okay, let's get into it."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.287649,
+      "end": 2.323627,
+      "text": " um, so given data, given data of a system, some things we can do, some things."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.323627,
+      "end": 2.32977,
+      "text": " We can do."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.32977,
+      "end": 2.35434,
+      "text": " This reminds me of a Deltron song, Things We Can Do."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.35434,
+      "end": 2.376716,
+      "text": " uh, and I'm just going to start going in order."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.376716,
+      "end": 2.393827,
+      "text": " Okay, so the first thing we can do."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.393827,
+      "end": 2.437263,
+      "text": " um, and we're going to start here actually because this is where the statistics is the easiest."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.437263,
+      "end": 2.500004,
+      "text": " Just like in probability, we started from the intro kind of baby steps and then we worked up very quickly to some pretty advanced concepts."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.500004,
+      "end": 2.518432,
+      "text": " We're going to do the same thing here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.518432,
+      "end": 2.546073,
+      "text": " So, uh, we're going to do something called survey sampling."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.546073,
+      "end": 2.571959,
+      "text": " So, uh, we draw A small sample from a large population."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.571959,
+      "end": 2.611885,
+      "text": " So if we draw, so this is essentially another way of saying, you know, survey sampling."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.611885,
+      "end": 2.642159,
+      "text": " So this is called survey sampling, uh survey sampling or polling."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.642159,
+      "end": 2.688228,
+      "text": " And the idea here is, what can we say about the larger population from the small sample that we draw?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.688228,
+      "end": 2.736491,
+      "text": " And how big is a big enough sample to say things with statistical confidence about this larger population?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.736491,
+      "end": 2.77905,
+      "text": " So, some of the things we're going to do, for example, there is this notion of a sample mean."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.77905,
+      "end": 2.800988,
+      "text": " If I have this sample, I can take the average."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.800988,
+      "end": 2.852322,
+      "text": " Maybe I'm measuring, you know, people's political preferences or the height of an American, you know, like which."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.852322,
+      "end": 2.918573,
+      "text": " Clearly follows a normal distribution, and I might draw a small sample of 100 people to try to say things about the larger population distribution."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.918573,
+      "end": 2.945776,
+      "text": " So, there's this notion of something called a sample mean."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.945776,
+      "end": 2.958061,
+      "text": " It's a really cool idea."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 2.958061,
+      "end": 3.005446,
+      "text": " You literally take your small sample, the the variable you're measuring, and you take the average value."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.005446,
+      "end": 3.022119,
+      "text": " It's just the mean of your sample."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.022119,
+      "end": 3.036598,
+      "text": " Sometimes we call this x bar."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.036598,
+      "end": 3.136194,
+      "text": " And in the last set of lectures in probability, this kind of culminated in something called the central limit theorem, which showed that this sample mean from actual data tends to be distributed as a normal random variable."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.136194,
+      "end": 3.222628,
+      "text": " where the mean of this normal distribution is the mean mu of the population of the true population, and the variance of this random variable is sigma squared over n, where n is the sample size."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.222628,
+      "end": 3.229648,
+      "text": " Sample size."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.229648,
+      "end": 3.255973,
+      "text": " So this is the kind of thing you can do with statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.255973,
+      "end": 3.278349,
+      "text": " This is kind of where we're going to start off."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.278349,
+      "end": 3.378823,
+      "text": " We're going to take a small sample, compute its mean, and we're going to show with the central limit theorem that that's a normally distributed random variable, where mu and sigma squared are the population mean and variance."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.378823,
+      "end": 3.418311,
+      "text": " Mean and variance, and n is the sample size of the sample I took to compute this mean."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.418311,
+      "end": 3.487195,
+      "text": " This is incredibly powerful and this allows me, because I have this variance here, it essentially says that this variable will converge to the true mean."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.487195,
+      "end": 3.557395,
+      "text": " If I take the average of a sample, it will tell me something about the average of my population, and the variance tells me how close to the true value I am."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.557395,
+      "end": 3.574506,
+      "text": " How big of an n do I need for this?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.574506,
+      "end": 3.585475,
+      "text": " variance to be small."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.585475,
+      "end": 3.624085,
+      "text": " How, how much wiggle room do I have in this estimate of the true mean for a given n?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.624085,
+      "end": 3.64339,
+      "text": " So this tells me a lot of useful things."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.64339,
+      "end": 3.695163,
+      "text": " It tells me how I might design an experiment if I want a certain amount of accuracy or uncertainty in my estimate."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.695163,
+      "end": 3.707887,
+      "text": " Really, really important."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.707887,
+      "end": 3.733773,
+      "text": " And this is a simple place to start is survey sampling."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.733773,
+      "end": 3.740354,
+      "text": " Okay, good."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.740354,
+      "end": 3.766679,
+      "text": " um, and this is true for any distribution of of my data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.766679,
+      "end": 3.79783,
+      "text": " It doesn't have to be from, you know, normally distributed heights."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.79783,
+      "end": 3.885141,
+      "text": " I can can I can take a samples of um, of large population that has some weird distribution, and that sample mean will still be a normally distributed random variable by the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.885141,
+      "end": 3.958851,
+      "text": " That's the power of probability, are things like the central limit theorem, which are extremely general, powerful statements about arbitrary data and distributions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.958851,
+      "end": 3.97333,
+      "text": " So that's our starting point."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.97333,
+      "end": 3.99439,
+      "text": " um, 2 is going to get even more interesting."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 3.99439,
+      "end": 4.052305,
+      "text": " Okay, so this is just kind of laying the foundation with some easy math that ties back to probability, ties data to probability."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.052305,
+      "end": 4.076436,
+      "text": " Now, we're going to start doing hypothesis testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.076436,
+      "end": 4.090037,
+      "text": " So testing, um, hypotheses."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.090037,
+      "end": 4.115046,
+      "text": " Hyp, and this is literally called hypothesis testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.115046,
+      "end": 4.151901,
+      "text": " um, you know, and the hypothesis, there are so many of these you can write down."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.151901,
+      "end": 4.198409,
+      "text": " I'm just going to give a few to give you a flavor of the kinds of things we're going to be able to do."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.198409,
+      "end": 4.213765,
+      "text": " Really, really powerful things."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.213765,
+      "end": 4.224734,
+      "text": " um, does a drug work?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.224734,
+      "end": 4.28221,
+      "text": " Okay, so let's say that there's some new super drug that is supposed to cure cancer or, you know, cause incredible weight loss."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.28221,
+      "end": 4.293179,
+      "text": " uh, does a drug work?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.293179,
+      "end": 4.298005,
+      "text": " Or not."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.298005,
+      "end": 4.319943,
+      "text": " This is something we can test with statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.319943,
+      "end": 4.365573,
+      "text": " We can essentially have a control group and a treatment group and test if their means are different."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.365573,
+      "end": 4.388388,
+      "text": " That would indicate that the drug did something."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.388388,
+      "end": 4.432702,
+      "text": " That's a hypothesis we can test using these distributions, using literally a normal distribution."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.432702,
+      "end": 4.447181,
+      "text": " um, did a marketing campaign."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.447181,
+      "end": 4.45815,
+      "text": " campaign work or not."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.45815,
+      "end": 4.494128,
+      "text": " So did a marketing campaign, uh did a marketing campaign increase web traffic?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.494128,
+      "end": 4.506413,
+      "text": " This is just an example."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.506413,
+      "end": 4.524402,
+      "text": " um, this is what we call A/B testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.524402,
+      "end": 4.611713,
+      "text": " So this is um a B testing, um in like computer science where you have, you know, you do a modification, you change something about your website and you see if people click on, you know, ads more."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.611713,
+      "end": 4.624876,
+      "text": " That would be A B testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.624876,
+      "end": 4.64462,
+      "text": " A drug working or not, this is a control."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.64462,
+      "end": 4.657783,
+      "text": " uh versus treatment group."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.657783,
+      "end": 4.690689,
+      "text": " Okay, this is kind of you'd have a control group and a treatment group."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.690689,
+      "end": 4.75694,
+      "text": " Other things you can do, um one of my absolute favorites, I actually um have been thinking about this a lot lately is are 2 distributions the same?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.75694,
+      "end": 4.771419,
+      "text": " Are 2 distributions The same."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.771419,
+      "end": 4.814855,
+      "text": " And this is what is called the chi-squared test, is going to tell us that, the chi-square test."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.814855,
+      "end": 4.860924,
+      "text": " And the chi-square is a distribution from probability that allows us to test a hypothesis using data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.860924,
+      "end": 4.874525,
+      "text": " So that becomes statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.874525,
+      "end": 4.89383,
+      "text": " um, really, really important ideas here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.89383,
+      "end": 4.9535,
+      "text": " About testing hypotheses with data based on probability models of how that data should behave, you can test lots of cool hypotheses."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.9535,
+      "end": 4.99913,
+      "text": " And this again generalizes to machine learning when those distributions are empirical distributions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 4.99913,
+      "end": 5.038179,
+      "text": " You can really think of machine learning as having empirical distributions from data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.038179,
+      "end": 5.075034,
+      "text": " Okay, so you get empirical probability models from a wealth of measurement data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.075034,
+      "end": 5.102237,
+      "text": " So testing hypotheses is going to be a big, big deal here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.102237,
+      "end": 5.13646,
+      "text": " um, and this also allows you to quantify how significant your results are."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.13646,
+      "end": 5.184284,
+      "text": " You don't just test these hypotheses, you get like a confidence of how likely the drug is to work or not."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.184284,
+      "end": 5.203589,
+      "text": " Like, am I 95% confident in this result?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.203589,
+      "end": 5.21368,
+      "text": " Am I 99% confident?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.21368,
+      "end": 5.235179,
+      "text": " You get a notion of statistical significance."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.235179,
+      "end": 5.259749,
+      "text": " uh, so you can quantify how significant a result is."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.259749,
+      "end": 5.266769,
+      "text": " A result is."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.266769,
+      "end": 5.270718,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.270718,
+      "end": 5.305818,
+      "text": " um, and this leads very naturally into something called experimental design."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.305818,
+      "end": 5.316348,
+      "text": " um, super important."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.316348,
+      "end": 5.380844,
+      "text": " If you are going to run a drug trial, let's say that you think you you have a new super drug, or let's say that you have a new super composite."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.380844,
+      "end": 5.404098,
+      "text": " It's going to make aircraft lighter and stronger."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.404098,
+      "end": 5.441831,
+      "text": " You've got a new material or a new drug, something new that's going to be amazing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.441831,
+      "end": 5.471227,
+      "text": " And you need to convince the world that it's safe and it works."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.471227,
+      "end": 5.51598,
+      "text": " You need to design a statistical experiment, a data collection protocol, and a hypothesis to test."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.51598,
+      "end": 5.552835,
+      "text": " So that you can convince people with some amount of significance of your result."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.552835,
+      "end": 5.654186,
+      "text": " And that is all about designing a statistical experiment to be honest, to be accurate, and to be significant so that you can convince other people of the effect of some, you know, new drug or new material or new whatever it is."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.654186,
+      "end": 5.668665,
+      "text": " Okay, so experimental design."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.668665,
+      "end": 5.678756,
+      "text": " is super important."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.678756,
+      "end": 5.736671,
+      "text": " And the dual of experimental design, the significance level that we quantify in a hypothesis test is usually called the p-value."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.736671,
+      "end": 5.757731,
+      "text": " You've probably heard of the p-value before."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.757731,
+      "end": 5.827054,
+      "text": " 05 is a statistically significant result, meaning there's like a 95% chance that, you know, I get the correct Answer, um if I if I say something happened."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.827054,
+      "end": 5.881898,
+      "text": " And so what that means is that a lot of people do bad statistics called p-hacking, where they do bad experimental design."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.881898,
+      "end": 5.955169,
+      "text": " They they do either through fraudulence or ignorance, they do a bad experimental design to get a p-value that's significant even though Their experiment was wrong."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.955169,
+      "end": 5.999483,
+      "text": " Okay, so there's lots of ways of getting significant statistical results by doing bad statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 5.999483,
+      "end": 6.020104,
+      "text": " I'm going to tell you about those pitfalls."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.020104,
+      "end": 6.034144,
+      "text": " We're going to code this up."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.034144,
+      "end": 6.06003,
+      "text": " All of this, you know, we're going to have examples in."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.06003,
+      "end": 6.192971,
+      "text": " Jupiter, uh in Python we're going to actually, you know, code up because this is data and testing, we're going to build code to do all of this and I'm going to show you in code what p-hacking looks like and what to look out for so that you can not fall into those traps of fraudulence and ignorance."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.192971,
+      "end": 6.207011,
+      "text": " Okay, super important stuff."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.207011,
+      "end": 6.257029,
+      "text": " um, and now the other kind of big part of this that I want to talk about, I think this is really, really cool."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.257029,
+      "end": 6.311873,
+      "text": " Maybe I'll go over here so I have a little more space, is this notion of fitting distributions and estimating parameters."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.311873,
+      "end": 6.353116,
+      "text": " So, um, kind of the 3rd big, big topic we're going to talk about is fitting distributions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.353116,
+      "end": 6.399185,
+      "text": " And then putting it here under machine learning because this is really the intro to machine learning."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.399185,
+      "end": 6.430775,
+      "text": " Fitting distributions, uh, and estimating parameters and estimating."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.430775,
+      "end": 6.437356,
+      "text": " parameters."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.437356,
+      "end": 6.441305,
+      "text": " Good."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.441305,
+      "end": 6.50975,
+      "text": " And so probability essentially involves, so probability involves this probability model, this probability density, probability of X, my random variable."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.50975,
+      "end": 6.541779,
+      "text": " Given some parameters theta, so I'll just label these really quickly."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.541779,
+      "end": 6.561962,
+      "text": " So this is my uh data given my parameters."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.561962,
+      "end": 6.588287,
+      "text": " These are the parameters of my probability distribution."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.588287,
+      "end": 6.632162,
+      "text": " So in the Gaussian example, this would be the mean and the standard deviation, things like that."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.632162,
+      "end": 6.647518,
+      "text": " Statistics is the flip of this."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.647518,
+      "end": 6.655416,
+      "text": " So statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.655416,
+      "end": 6.687006,
+      "text": " is all about finding the probability of my parameters given my data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.687006,
+      "end": 6.701485,
+      "text": " So it flips this on its head."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.701485,
+      "end": 6.754135,
+      "text": " It's this notion that given data, I want to find the best fit parameters, the best distribution that fits that data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.754135,
+      "end": 6.771246,
+      "text": " That's the statistics problem here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.771246,
+      "end": 6.798449,
+      "text": " And this really is uh very much a Bayesian uh perspective."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.798449,
+      "end": 6.820825,
+      "text": " This is literally the Bayesian inverse of this."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.820825,
+      "end": 6.946308,
+      "text": " So we're going to use Bayesian ideas a lot in statistics because we're Trying to kind of flip the paradigm where instead of estimating what the data should look like given a distribution with fixed parameters, we have data and we're trying to estimate the parameters from that data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.946308,
+      "end": 6.960787,
+      "text": " Okay, so that's what we mean."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.960787,
+      "end": 6.993255,
+      "text": " And we're going to look at a bunch of examples here of how to do this."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 6.993255,
+      "end": 7.033181,
+      "text": " Things like um the method of moments, you've probably seen this before, you might have."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.033181,
+      "end": 7.042834,
+      "text": " Method of moments."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.042834,
+      "end": 7.122687,
+      "text": " Very closely related to this sampling statistics here, you literally estimate things about your population from things like the first moment, the sample moment, things like that."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.122687,
+      "end": 7.166562,
+      "text": " um, we're going to talk about maximum likelihood estimation, max likelihood uh estimation, MLEs."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.166562,
+      "end": 7.18148,
+      "text": " This is a big, big, big topic."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.18148,
+      "end": 7.267475,
+      "text": " MLs are a super powerful way of turning this problem into an optimization problem, which means we get all of the power of modern optimization, machine learning, and data to solve this problem."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.267475,
+      "end": 7.289413,
+      "text": " So maximum likelihood estimates is a big deal."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.289413,
+      "end": 7.325829,
+      "text": " um, and that's this also transitions very nicely into the Bayesian perspective."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.325829,
+      "end": 7.363562,
+      "text": " We're also going to talk about things like goodness of fit and hypothesis testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.363562,
+      "end": 7.373215,
+      "text": " How good is a fit?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.373215,
+      "end": 7.399101,
+      "text": " So once I've fit these parameters, how good is the fit?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.399101,
+      "end": 7.407876,
+      "text": " Goodness of fit."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.407876,
+      "end": 7.419722,
+      "text": " And hypothesis testing."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.419722,
+      "end": 7.430691,
+      "text": " Confidence intervals."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.430691,
+      "end": 7.495187,
+      "text": " So once we get an estimate of these parameters, we can also give confidence intervals of of of kind of like what's the range of theta we think."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.495187,
+      "end": 7.535552,
+      "text": " So not just a fixed theta, but maybe I have a distribution of what I expect theta to be."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.535552,
+      "end": 7.557051,
+      "text": " That's kind of also the Bayesian perspective."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.557051,
+      "end": 7.575917,
+      "text": " I might have confidence intervals here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.575917,
+      "end": 7.600048,
+      "text": " uh, confidence intervals on theta hat, my estimate."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.600048,
+      "end": 7.642607,
+      "text": " Confidence intervals and hypothesis testing are really dual problems related to this p-value."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.642607,
+      "end": 7.675075,
+      "text": " uh, and then we're also going to talk about something super important."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.675075,
+      "end": 7.707543,
+      "text": " I'm just going to actually put this in pink because it's so important."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.707543,
+      "end": 7.724216,
+      "text": " um, is this idea of bootstrapping."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.724216,
+      "end": 7.751419,
+      "text": " And simulation, bootstrapping, and Monte Carlo simulation."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.751419,
+      "end": 7.767214,
+      "text": " Simulation is the key word here."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.767214,
+      "end": 7.865055,
+      "text": " So oftentimes there's things I want to know about my statistical distribution, like I might want to know, you know, the variance of this parameter estimate theta, and I can't compute it using pencil and paper analytics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.865055,
+      "end": 7.928674,
+      "text": " So I'll actually set up a big simulation, a Monte Carlo simulation to get a bootstrap estimate of the distribution of my Uncertain parameter."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.928674,
+      "end": 7.998435,
+      "text": " And again, this is the basis of a lot of modern Bayesian statistics and Bayesian machine learning is doing these Monte Carlo simulations and bootstrapping."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 7.998435,
+      "end": 8.062493,
+      "text": " So this is kind of going to be an advanced topic that segues us into how to do computational statistics with big data and nasty distributions."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.062493,
+      "end": 8.072146,
+      "text": " Pretty cool stuff."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.072146,
+      "end": 8.094084,
+      "text": " Okay, um, then I guess we're gonna keep going."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.094084,
+      "end": 8.102859,
+      "text": " I'm almost done."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.102859,
+      "end": 8.13401,
+      "text": " Topic 4 uh is going to be, you know, all about Bayesian statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.13401,
+      "end": 8.145856,
+      "text": " um Bayesian statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.145856,
+      "end": 8.185344,
+      "text": " And I'm going to have Bayesian statistics kind of woven out throughout these lectures."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.185344,
+      "end": 8.222199,
+      "text": " So we're going to get, you know, an intro to Bayes in this uh statistics module."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.222199,
+      "end": 8.286257,
+      "text": " But realistically, we're going to have a lot deeper dives into Bayes later in my optimization boot camp, in physics-informed machine learning."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.286257,
+      "end": 8.311705,
+      "text": " Bayesian Frameworks allow you to take prior knowledge."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.311705,
+      "end": 8.367426,
+      "text": " Maybe I know something about the distribution or I know something about theta or I know something about the physical world."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.367426,
+      "end": 8.405597,
+      "text": " It allows me to build in that prior knowledge to these these statistical estimates."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.405597,
+      "end": 8.446401,
+      "text": " That's a huge topic in optimization, machine learning, physics informed machine learning."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.446401,
+      "end": 8.476236,
+      "text": " So this is also going to be something we cover a lot more later."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.476236,
+      "end": 8.503877,
+      "text": " um, a good way to think about this is Probability tells me."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.503877,
+      "end": 8.547313,
+      "text": " A model of how I think a fair coin or a biased coin will behave as a Bernoulli random variable."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.547313,
+      "end": 8.560037,
+      "text": " We have a model for this."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.560037,
+      "end": 8.617075,
+      "text": " And if I flip this coin 10 times, then the number of heads is going to be a binomially binomially distributed random variable."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.617075,
+      "end": 8.668409,
+      "text": " And if I flip it 100 times, that binomial starts to look like a normal distribution by the central limit theorem."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.668409,
+      "end": 8.677623,
+      "text": " Things like that."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.677623,
+      "end": 8.688153,
+      "text": " The statistics view."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.688153,
+      "end": 8.701316,
+      "text": " is a little bit different."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.701316,
+      "end": 8.725009,
+      "text": " Let's say I have this coin and I flip it 10 times."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.725009,
+      "end": 8.744314,
+      "text": " Let's say it comes up 10 heads in a row."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.744314,
+      "end": 8.773272,
+      "text": " The statistics question is, do I think this this coin is fair."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.773272,
+      "end": 8.803546,
+      "text": " What do I think the probability is of getting heads versus tails?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.803546,
+      "end": 8.829871,
+      "text": " Can I estimate those quantities and those uncertainties?"
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.829871,
+      "end": 8.851809,
+      "text": " Bayesian statistics is a really important way."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.851809,
+      "end": 8.87594,
+      "text": " If I flip a coin, And it is heads 3 times in a row."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.87594,
+      "end": 8.943069,
+      "text": " Some of these statistics methods kind of will fail and incorrectly assume that the parameter theta of how likely it is to flip a heads is equal to 1."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.943069,
+      "end": 8.958864,
+      "text": " It's always going to flip heads."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.958864,
+      "end": 8.9672,
+      "text": " And that's bad."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.9672,
+      "end": 8.993964,
+      "text": " Bayesian statistics allows me to bake in prior knowledge."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 8.993964,
+      "end": 9.0374,
+      "text": " If I just see a coin, if I feel a coin, my Prior, pretty strong prior is that it's a fair coin."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.0374,
+      "end": 9.086979,
+      "text": " So even if I flip 3 heads in a row, that's not going to shake my foundational belief in this coin being fair."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.086979,
+      "end": 9.137435,
+      "text": " It's going to take a lot more evidence for me to update my prior and say, oh, maybe if I get 15 heads in a row."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.137435,
+      "end": 9.156301,
+      "text": " Shit, this is probably not a fair coin."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.156301,
+      "end": 9.16025,
+      "text": " Okay."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.16025,
+      "end": 9.222991,
+      "text": " So Bayesian statistics allows me to build in a lot of prior knowledge to robustify and improve statistics when I have that prior knowledge."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.222991,
+      "end": 9.247561,
+      "text": " Now, this relies on you having good prior knowledge."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.247561,
+      "end": 9.263356,
+      "text": " Bad priors cause bad statistics."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.263356,
+      "end": 9.292752,
+      "text": " And then, you know, dot dot dot there's going to be a lot more."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.292752,
+      "end": 9.364268,
+      "text": " This is going to be more and more and more so we're going to talk about tons of interesting Advanced topics that I find interesting, things like Benford's Law."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.364268,
+      "end": 9.382696,
+      "text": " I love Benford's Law, it's incredible."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.382696,
+      "end": 9.423939,
+      "text": " uh Markov chains, uh are ways of kind of merging differential equations and probabilities."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.423939,
+      "end": 9.438857,
+      "text": " We'll talk about random walks."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.438857,
+      "end": 9.492823,
+      "text": " um, we'll talk about, you know, Gaussian processes for again stochastic differential equations and and much, much more."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.492823,
+      "end": 9.581012,
+      "text": " And eventually, you know, what we're really getting towards is modern statistics and data analysis, which is, we, you know, we call this machine learning, fitting empirical distributions from data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.581012,
+      "end": 9.590665,
+      "text": " I'm super excited."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.590665,
+      "end": 9.632346,
+      "text": " To walk you through this, this should be about 10 hours, kind of intermediate and advanced."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.632346,
+      "end": 9.714831,
+      "text": " This is going to give you a set of tools like calculus, like linear algebra, like differential equation to really model the real world and its complexity and its uncertainty from data."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.714831,
+      "end": 9.731942,
+      "text": " I'm excited to share this with you."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.731942,
+      "end": 9.74335,
+      "text": " I hope you're excited."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.74335,
+      "end": 9.755196,
+      "text": " uh stay tuned for more."
+    },
+    {
+      "number": "12",
+      "title": "1_Introduction to Statistics and Data Analysis.mp3",
+      "start": 9.755196,
+      "end": 9.76,
+      "text": " Thanks."
+    }
+  ]
+}
